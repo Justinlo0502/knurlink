@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="1120" height="500" role="img" aria-label="Custom board power: a power-path charger, reversed-battery protection, one 3.0 V rail, and firmware control of charging" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>Custom board power: a power-path charger, reversed-battery protection, one 3.0 V rail, and firmware control of charging</title><rect width="1120" height="500" fill="#ffffff"/><path d="M310 112L295 120L295 104Z" fill="#d23a16"/>
+<path d="M174 112L297 112" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M640 112L625 120L625 104Z" fill="#d23a16"/>
+<path d="M510 112L627 112" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M910 112L895 120L895 104Z" fill="#d23a16"/>
+<path d="M810 112L897 112" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M410 154L418 169L402 169Z" fill="#d23a16"/>
+<path d="M410 240L402 225L418 225Z" fill="#d23a16"/>
+<path d="M410 227L410 167" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M685 240L677 225L693 225Z" fill="#d23a16"/>
+<path d="M410 197L685 197L685 227" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M410 316L418 331L402 331Z" fill="#d23a16"/>
+<path d="M410 396L402 381L418 381Z" fill="#d23a16"/>
+<path d="M410 383L410 329" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M910 278L898 284L898 272Z" fill="#14181f"/>
+<path d="M770 278L900 278" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M910 340L898 346L898 334Z" fill="#14181f"/>
+<path d="M204 436L262 436L262 340L900 340" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M310 135L298 141L298 129Z" fill="#14181f"/>
+<path d="M262 340L262 135L300 135" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M510 135L522 129L522 141Z" fill="#1550e0"/>
+<path d="M910 440L560 440L560 135L520 135" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="24" y="70" width="150" height="84" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
+<text x="99" y="109.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">USB-C</text>
+<text x="99" y="127.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">5 V</text>
+<rect x="310" y="70" width="200" height="84" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
+<text x="410" y="98.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Charger and</text>
+<text x="410" y="120.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">power path</text>
+<text x="410" y="138.7" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">BQ24074, 109 mA</text>
+<rect x="640" y="70" width="170" height="84" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
+<text x="725" y="109.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">3.0 V regulator</text>
+<text x="725" y="127.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">TLV75530</text>
+<rect x="910" y="70" width="186" height="84" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="1003" y="100.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">All chips</text>
+<text x="1003" y="118.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">processor, sensor,</text>
+<text x="1003" y="136.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">memory</text>
+<rect x="320" y="240" width="180" height="76" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
+<text x="410" y="275.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Reverse guard</text>
+<text x="410" y="293.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">Q1, AO3401A</text>
+<rect x="320" y="396" width="180" height="80" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
+<text x="410" y="424.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Battery cell</text>
+<text x="410" y="442.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">3.0 to 4.2 V,</text>
+<text x="410" y="460.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">protected</text>
+<rect x="24" y="396" width="180" height="80" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
+<text x="114" y="424.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Temperature</text>
+<text x="114" y="442.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">10k sensor under</text>
+<text x="114" y="460.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">the cell</text>
+<rect x="600" y="240" width="170" height="76" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
+<text x="685" y="275.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Voltage divider</text>
+<text x="685" y="293.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">halves the voltage</text>
+<rect x="910" y="240" width="186" height="236" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="1003" y="346.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Processor</text>
+<text x="1003" y="364.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">checks the cell and</text>
+<text x="1003" y="382.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">can stop charging</text>
+<text x="242" y="100.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="middle">5 V (VBUS)</text>
+<text x="575" y="100.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="middle">VSYS</text>
+<text x="860" y="100.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="middle">3.0 V</text>
+<text x="422" y="181.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="start">VBAT</text>
+<circle cx="410" cy="197" r="6" fill="#d23a16"/>
+<text x="422" y="361.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="start">cell +</text>
+<text x="838" y="267.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">cell voltage</text>
+<text x="700" y="361.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">cell temperature</text>
+<circle cx="262" cy="340" r="4.5" fill="#14181f"/>
+<text x="252" y="255.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">too hot: charger stops</text>
+<text x="730" y="429.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">stop above 45 °C (CHG_nEN)</text></svg>

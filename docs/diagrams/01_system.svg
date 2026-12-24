@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="1120" height="500" role="img" aria-label="The bar moves the pod, the pod measures and sends over Bluetooth, the phone app shows speed and effort to the lifter" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>The bar moves the pod, the pod measures and sends over Bluetooth, the phone app shows speed and effort to the lifter</title><rect width="1120" height="500" fill="#ffffff"/><rect x="236" y="40" width="400" height="350" rx="14" fill="#f5f6f8" stroke="#9aa2ad" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="800" y="40" width="296" height="350" rx="14" fill="#f5f6f8" stroke="#9aa2ad" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M94 170L100 182L88 182Z" fill="#6b7380"/>
+<path d="M94 270L94 180" fill="none" stroke="#6b7380" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 6" stroke-linecap="round"/>
+<path d="M262 128L250 134L250 122Z" fill="#6b7380"/>
+<path d="M164 128L252 128" fill="none" stroke="#6b7380" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 6" stroke-linecap="round"/>
+<path d="M490 128L473 137L473 119Z" fill="#14181f"/>
+<path d="M402 128L475 128" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M550 270L541 253L559 253Z" fill="#14181f"/>
+<path d="M550 170L559 187L541 187Z" fill="#14181f"/>
+<path d="M550 185L550 255" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M490 156L475 164L475 148Z" fill="#d23a16"/>
+<path d="M332 270L332 220L452 220L452 156L477 156" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M332 170L340 185L324 185Z" fill="#d23a16"/>
+<path d="M332 220L332 183" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
+<path d="M826 115.4L814 121.4L814 109.4Z" fill="#0a86b5"/>
+<path d="M610 115.4L816 115.4" fill="none" stroke="#0a86b5" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round"/>
+<path d="M948 186L939 169L957 169Z" fill="#14181f"/>
+<path d="M948 152L948 171" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M948 296L939 279L957 279Z" fill="#14181f"/>
+<path d="M948 262L948 281" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M74 354L80 366L68 366Z" fill="#6b7380"/>
+<path d="M996.8 372L996.8 470L74 470L74 364" fill="none" stroke="#6b7380" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 6" stroke-linecap="round"/>
+<path d="M909 372L915 384L903 384Z" fill="#6b7380"/>
+<path d="M124.8 354L124.8 426L909 426L909 382" fill="none" stroke="#6b7380" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 6" stroke-linecap="round"/>
+<text x="252" y="65.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="start">Pod</text>
+<text x="292.234" y="65.0" font-size="14" font-weight="500" fill="#4c5460" text-anchor="start">strapped to the bar</text>
+<text x="816" y="65.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="start">Phone app</text>
+<rect x="24" y="86" width="140" height="84" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
+<text x="94" y="125.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Barbell</text>
+<text x="94" y="143.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">loaded</text>
+<rect x="24" y="270" width="140" height="84" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
+<text x="94" y="318.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Lifter</text>
+<rect x="262" y="86" width="140" height="84" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
+<text x="332" y="127.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Motion</text>
+<text x="332" y="148.9" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">sensor</text>
+<path d="M269.8 86L278.8 99L287.8 86" fill="none" stroke="#0b7a5e" stroke-width="2"/>
+<rect x="490" y="86" width="120" height="84" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="550" y="129.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Processor</text>
+<text x="550" y="147.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">with radio</text>
+<path d="M495.4 86L504.4 99L513.4 86" fill="none" stroke="#1d4fb8" stroke-width="2"/>
+<rect x="262" y="270" width="140" height="84" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
+<text x="332" y="309.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Battery</text>
+<text x="332" y="327.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">150 mAh</text>
+<rect x="490" y="270" width="120" height="84" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
+<text x="550" y="309.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Memory</text>
+<text x="550" y="327.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">keeps the set</text>
+<rect x="826" y="76" width="244" height="76" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="948" y="111.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Clean up each rep</text>
+<text x="948" y="129.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">final speed</text>
+<rect x="826" y="186" width="244" height="76" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="948" y="221.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Estimate effort</text>
+<text x="948" y="239.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">reps in reserve, RPE</text>
+<rect x="826" y="296" width="244" height="76" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="948" y="331.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Screen</text>
+<text x="948" y="349.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">one result per rep</text>
+<text x="104" y="225.0" font-size="14" font-weight="500" fill="#4c5460" text-anchor="start">lifts</text>
+<text x="200" y="118.0" font-size="14" font-weight="500" fill="#4c5460" text-anchor="middle">moves</text>
+<path d="M430 139L442 117" stroke="#14181f" stroke-width="2.4"/>
+<text x="443" y="150.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
+<text x="436" y="103.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">motion</text>
+<path d="M544 231L556 209" stroke="#14181f" stroke-width="2.4"/>
+<text x="563" y="227.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="start">6</text>
+<text x="536" y="201.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">store and</text>
+<text x="536" y="218.5" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">read back</text>
+<circle cx="332" cy="220" r="6" fill="#d23a16"/>
+<text x="264" y="225.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="start">power</text>
+<text x="718" y="105.0" font-size="14" font-weight="500" fill="#0a86b5" text-anchor="middle">Bluetooth</text>
+<text x="560" y="491.0" font-size="14" font-weight="500" fill="#4c5460" text-anchor="middle">sees speed, reps in reserve and RPE</text>
+<text x="560" y="415.0" font-size="14" font-weight="500" fill="#4c5460" text-anchor="middle">enters the load and their own call</text></svg>

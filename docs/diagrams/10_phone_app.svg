@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 580" width="1120" height="580" role="img" aria-label="In the app a quality check decides whether a rep shows its speed or is marked with no number, and three inputs feed the effort estimate" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>In the app a quality check decides whether a rep shows its speed or is marked with no number, and three inputs feed the effort estimate</title><rect width="1120" height="580" fill="#ffffff"/><path d="M230 108L213 117L213 99Z" fill="#14181f"/>
+<path d="M164 108L215 108" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M446 108L429 117L429 99Z" fill="#14181f"/>
+<path d="M380 108L431 108" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M700 107L683 116L683 98Z" fill="#14181f"/>
+<path d="M616 107L685 107" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M700 144L688 150L688 138Z" fill="#14181f"/>
+<path d="M640 144L690 144" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M531 230L522 213L540 213Z" fill="#14181f"/>
+<path d="M531 146L531 215" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M739 171L745 183L733 183Z" fill="#1550e0"/>
+<path d="M616 268L739 268L739 181" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M930 125.5L913 134.5L913 116.5Z" fill="#14181f"/>
+<path d="M778 125.5L915 125.5" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M850 320L841 303L859 303Z" fill="#14181f"/>
+<path d="M850 125.5L850 305" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M820 410L829 427L811 427Z" fill="#14181f"/>
+<path d="M124 516L124 556L820 556L820 425" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M740 410L749 427L731 427Z" fill="#14181f"/>
+<path d="M486 478L740 478L740 425" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M930 365L913 374L913 356Z" fill="#14181f"/>
+<path d="M870 365L915 365" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<rect x="24" y="70" width="140" height="76" rx="7" fill="#c8efff" stroke="#0a6f96" stroke-width="2.4"/>
+<text x="94" y="105.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Bluetooth</text>
+<text x="94" y="123.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">motion stream</text>
+<rect x="230" y="70" width="150" height="76" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="305" y="105.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Collect rep</text>
+<text x="305" y="123.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">ask again for gaps</text>
+<rect x="446" y="70" width="170" height="76" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="531" y="105.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Clean up speed</text>
+<text x="531" y="123.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">uses both rests</text>
+<rect x="446" y="230" width="170" height="76" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="531" y="265.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Quality check</text>
+<text x="531" y="283.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">clipped? no rest?</text>
+<path d="M700 70L778 90V161L700 181Z" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="709" y="112.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">1</text>
+<text x="709" y="149.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">0</text>
+<rect x="24" y="440" width="200" height="76" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
+<text x="124" y="475.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Lifter history</text>
+<text x="124" y="493.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">load, reps, past speeds</text>
+<rect x="286" y="440" width="200" height="76" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
+<text x="386" y="475.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Lifter’s own call</text>
+<text x="386" y="493.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">asked first</text>
+<rect x="700" y="320" width="170" height="90" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="785" y="362.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Estimate effort</text>
+<text x="785" y="380.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">as a range</text>
+<rect x="930" y="95.5" width="166" height="60" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="1013" y="122.6" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Speed</text>
+<text x="1013" y="141.3" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">this rep</text>
+<rect x="930" y="320" width="166" height="90" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="1013" y="353.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Effort</text>
+<text x="1013" y="371.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">reps in reserve,</text>
+<text x="1013" y="389.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">RPE, today’s 1RM</text>
+<text x="196" y="93.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">208/s</text>
+<text x="654" y="93.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">speed</text>
+<text x="692" y="168.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">no number</text>
+<text x="664" y="257.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">pass = 1</text>
+<text x="854" y="111.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">speed or no number</text>
+<circle cx="850" cy="125.5" r="6" fill="#14181f"/>
+<text x="838" y="235.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">only reps</text>
+<text x="838" y="253.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">that pass</text>
+<text x="470" y="543.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">reps usually made at this load</text>
+<text x="610" y="465.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">reps left, by feel</text></svg>

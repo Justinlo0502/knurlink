@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" aria-label="Samples enter at 833 per second, are checked for clipping, averaged to 208 per second, then stored, sent and used for live speed" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>Samples enter at 833 per second, are checked for clipping, averaged to 208 per second, then stored, sent and used for live speed</title><rect width="1120" height="480" fill="#ffffff"/><path d="M260 115L243 124L243 106Z" fill="#14181f"/>
+<path d="M174 115L245 115" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M496 115L479 124L479 106Z" fill="#14181f"/>
+<path d="M410 115L481 115" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M742 115L725 124L725 106Z" fill="#14181f"/>
+<path d="M656 115L727 115" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M960 270L951 253L969 253Z" fill="#14181f"/>
+<path d="M892 115L960 115L960 255" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M385 270L376 253L394 253Z" fill="#14181f"/>
+<path d="M960 215L385 215L385 255" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M635 270L626 253L644 253Z" fill="#14181f"/>
+<path d="M635 215L635 255" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M740 420L723 429L723 411Z" fill="#14181f"/>
+<path d="M635 350L635 420L725 420" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M900 430L917 421L917 439Z" fill="#14181f"/>
+<path d="M960 350L960 430L915 430" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M204 310L221 301L221 319Z" fill="#14181f"/>
+<path d="M310 310L219 310" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M740 444L723 453L723 435Z" fill="#14181f"/>
+<path d="M114 350L114 444L725 444" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M1060 310L1072 304L1072 316Z" fill="#1550e0"/>
+<path d="M576 70L576 34L1090 34L1090 310L1070 310" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="24" y="70" width="150" height="90" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
+<text x="99" y="116.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Motion sensor</text>
+<text x="99" y="134.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">6 axes, 16 bits</text>
+<path d="M33.0 70L42.0 83L51.0 70" fill="none" stroke="#0b7a5e" stroke-width="2"/>
+<rect x="260" y="70" width="150" height="90" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
+<text x="335" y="107.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Sample buffer</text>
+<text x="335" y="125.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">inside the</text>
+<text x="335" y="143.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">sensor chip</text>
+<path d="M269.0 70L278.0 83L287.0 70" fill="none" stroke="#6a3cc4" stroke-width="2"/>
+<rect x="496" y="70" width="160" height="90" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="576" y="112.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Clip check</text>
+<text x="576" y="130.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">at the 32 g limit?</text>
+<rect x="742" y="70" width="150" height="90" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="817" y="116.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Average</text>
+<text x="817" y="134.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">every 4 samples</text>
+<path d="M751.0 70L760.0 83L769.0 70" fill="none" stroke="#1d4fb8" stroke-width="2"/>
+<rect x="24" y="270" width="180" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="114" y="307.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Upload</text>
+<text x="114" y="325.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">between sets</text>
+<rect x="310" y="270" width="150" height="80" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
+<text x="385" y="307.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Flash log</text>
+<text x="385" y="325.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">12 minutes</text>
+<rect x="560" y="270" width="150" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="635" y="298.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Packer</text>
+<text x="635" y="316.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">16 samples</text>
+<text x="635" y="334.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">per block</text>
+<rect x="860" y="270" width="200" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="960" y="307.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Live speed filter</text>
+<text x="960" y="325.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">finds reps</text>
+<rect x="740" y="400" width="160" height="60" rx="7" fill="#c8efff" stroke="#0a6f96" stroke-width="2.4"/>
+<text x="820" y="435.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="middle">Bluetooth radio</text>
+<path d="M204 126L216 104" stroke="#14181f" stroke-width="2.4"/>
+<text x="217" y="137.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">96</text>
+<text x="212" y="93.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">833/s</text>
+<path d="M440 126L452 104" stroke="#14181f" stroke-width="2.4"/>
+<text x="453" y="137.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
+<text x="448" y="93.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">I²C</text>
+<path d="M686 126L698 104" stroke="#14181f" stroke-width="2.4"/>
+<text x="699" y="137.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">96</text>
+<text x="694" y="93.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">833/s</text>
+<path d="M954 171L966 149" stroke="#14181f" stroke-width="2.4"/>
+<text x="973" y="167.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="start">96</text>
+<text x="930" y="100.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">208/s</text>
+<circle cx="960" cy="215" r="6" fill="#14181f"/>
+<text x="800" y="202.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">2.5 kB/s</text>
+<circle cx="635" cy="215" r="6" fill="#14181f"/>
+<text x="622" y="401.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">motion stream</text>
+<text x="972" y="395.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="start">rep result, 32 bytes</text>
+<text x="257" y="295.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">full set</text>
+<text x="300" y="431.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">stored set</text>
+<text x="830" y="23.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">clipped: mark this rep</text></svg>

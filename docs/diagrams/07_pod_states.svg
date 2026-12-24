@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590" width="1120" height="590" role="img" aria-label="Pod state machine with five states: Sleep, Idle, Armed, In set and Charging" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>Pod state machine with five states: Sleep, Idle, Armed, In set and Charging</title><rect width="1120" height="590" fill="#ffffff"/><path d="M385.346 150L373.346 156L373.346 144Z" fill="#1550e0"/>
+<path d="M224.654 150L375.346 150" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M224.654 190L236.654 184L236.654 196Z" fill="#1550e0"/>
+<path d="M385.346 190L234.654 190" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M744 170L732 176L732 164Z" fill="#1550e0"/>
+<path d="M580 170L734 170" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M130 108L124 96L136 96Z" fill="#1550e0"/>
+<path d="M870 98L870 44L130 44L130 98" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M835 392.942L829 380.942L841 380.942Z" fill="#1550e0"/>
+<path d="M835 239.166L835 382.942" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M905 239.166L911 251.166L899 251.166Z" fill="#1550e0"/>
+<path d="M905 392.942L905 249.166" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M445 397.43L439 385.43L451 385.43Z" fill="#1550e0"/>
+<path d="M445 228.078L445 387.43" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M515 228.078L521 240.078L509 240.078Z" fill="#1550e0"/>
+<path d="M515 397.43L515 238.078" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M480 108L474 96L486 96Z" fill="#14181f"/>
+<path d="M480 72L480 98" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="130" cy="170" rx="100" ry="62" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
+<text x="130" y="158.5" font-size="18" font-weight="700" fill="#14181f" text-anchor="middle">Sleep</text>
+<text x="130" y="177.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">sensor watches</text>
+<text x="130" y="195.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">for movement</text>
+<ellipse cx="480" cy="170" rx="100" ry="62" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
+<text x="480" y="167.4" font-size="18" font-weight="700" fill="#14181f" text-anchor="middle">Idle</text>
+<text x="480" y="186.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">Bluetooth on</text>
+<ellipse cx="870" cy="170" rx="126" ry="72" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
+<text x="870" y="158.5" font-size="18" font-weight="700" fill="#14181f" text-anchor="middle">Armed</text>
+<text x="870" y="177.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">zero the gyro,</text>
+<text x="870" y="195.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">upload the last set</text>
+<ellipse cx="870" cy="460" rx="122" ry="70" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
+<text x="870" y="448.5" font-size="18" font-weight="700" fill="#14181f" text-anchor="middle">In set</text>
+<text x="870" y="467.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">log, stream,</text>
+<text x="870" y="485.4" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">count reps</text>
+<ellipse cx="480" cy="460" rx="110" ry="66" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
+<text x="480" y="457.4" font-size="18" font-weight="700" fill="#14181f" text-anchor="middle">Charging</text>
+<text x="480" y="476.5" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">pod off the bar</text>
+<text x="305" y="137.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">button or movement</text>
+<text x="305" y="213.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">still for 10 min</text>
+<text x="305" y="231.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">or long press</text>
+<text x="662" y="139.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">bar still for 2 s,</text>
+<text x="662" y="156.5" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">or button</text>
+<text x="640" y="33.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">still for 10 min or long press</text>
+<text x="822" y="311.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="end">bar moves and height</text>
+<text x="822" y="328.5" font-size="14" font-weight="500" fill="#1550e0" text-anchor="end">changes by 3 cm</text>
+<text x="918" y="311.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="start">still for 8 s after a rep,</text>
+<text x="918" y="328.5" font-size="14" font-weight="500" fill="#1550e0" text-anchor="start">or button</text>
+<text x="434" y="321.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="end">USB plugged in</text>
+<text x="526" y="321.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="start">USB removed</text>
+<text x="468" y="87.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">power on</text>
+<text x="24" y="567.3" font-size="15" font-weight="500" fill="#3a424e" text-anchor="start">Each circle is a state, and the words inside it are what the pod does there. Each arrow is the event that moves it on.</text></svg>
