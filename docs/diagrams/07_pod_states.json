@@ -1,0 +1,20 @@
+{
+  "title": "What the pod is doing",
+  "blocks": [
+    {"id": "s", "name": "Sleep", "desc": "Watches for movement", "kind": "external", "at": [0, 0]},
+    {"id": "i", "name": "Idle", "desc": "Bluetooth on", "kind": "controller", "at": [1, 0]},
+    {"id": "c", "name": "Charging", "desc": "Pod off the bar", "kind": "power", "at": [2, 0]},
+    {"id": "a", "name": "Armed", "desc": "Zeroes gyro, uploads", "kind": "sensor", "at": [1, 1]},
+    {"id": "n", "name": "In set", "desc": "Logs and counts reps", "kind": "display", "at": [2, 1]}
+  ],
+  "links": [
+    {"from": "s", "to": "i", "label": "Button or movement"},
+    {"from": "i", "to": "s", "label": "Still 10 min or long press"},
+    {"from": "i", "to": "c", "label": "USB plugged in"},
+    {"from": "c", "to": "i", "label": "USB removed"},
+    {"from": "i", "to": "a", "label": "Still 2 s, or button"},
+    {"from": "a", "to": "n", "label": "Bar moves 3 cm"},
+    {"from": "n", "to": "a", "label": "Still 8 s, or button"},
+    {"from": "a", "to": "s", "label": "Still 10 min or long press"}
+  ]
+}

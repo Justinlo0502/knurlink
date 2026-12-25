@@ -1,105 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" role="img" aria-label="Gyro and accelerometer become bar speed and height by two integrations. A rest detector and a hit detector correct them" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>Gyro and accelerometer become bar speed and height by two integrations. A rest detector and a hit detector correct them</title><rect width="1120" height="640" fill="#ffffff"/><path d="M260 70L243 79L243 61Z" fill="#14181f"/>
-<path d="M190 70L245 70" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M260 220L243 229L243 211Z" fill="#14181f"/>
-<path d="M190 220L245 220" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M335 110L344 127L326 127Z" fill="#14181f"/>
-<path d="M335 180L335 125" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M470 70L453 79L453 61Z" fill="#14181f"/>
-<path d="M410 70L455 70" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M670 70L653 79L653 61Z" fill="#14181f"/>
-<path d="M590 70L655 70" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M890 70L873 79L873 61Z" fill="#14181f"/>
-<path d="M800 70L875 70" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M735 180L726 163L744 163Z" fill="#14181f"/>
-<path d="M735 110L735 165" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M890 220L873 229L873 211Z" fill="#14181f"/>
-<path d="M800 220L875 220" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M965 180L956 163L974 163Z" fill="#14181f"/>
-<path d="M965 110L965 165" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M965 320L956 303L974 303Z" fill="#14181f"/>
-<path d="M965 260L965 305" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M735 260L744 277L726 277Z" fill="#14181f"/>
-<path d="M410 220L510 220L510 310L735 310L735 275" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M832 480L823 463L841 463Z" fill="#14181f"/>
-<path d="M832 220L832 465" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M860 520L877 511L877 529Z" fill="#14181f"/>
-<path d="M1040 70L1098 70L1098 520L875 520" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M220 520L203 529L203 511Z" fill="#14181f"/>
-<path d="M40 70L18 70L18 520L205 520" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M510 480L501 463L519 463Z" fill="#14181f"/>
-<path d="M180 520L180 440L510 440L510 465" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M600 560L609 577L591 577Z" fill="#14181f"/>
-<path d="M115 260L115 596L600 596L600 575" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M490 520L478 526L478 514Z" fill="#1550e0"/>
-<path d="M370 520L480 520" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M335 260L341 272L329 272Z" fill="#1550e0"/>
-<path d="M560 480L560 380L335 380L335 270" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M670 92L658 98L658 86Z" fill="#1550e0"/>
-<path d="M620 480L620 92L660 92" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M890 244L878 250L878 238Z" fill="#1550e0"/>
-<path d="M790 480L790 408L862 408L862 244L880 244" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<rect x="40" y="30" width="150" height="80" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
-<text x="115" y="71.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Accelerometer</text>
-<text x="115" y="89.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">motion + gravity</text>
-<path d="M49.0 30L58.0 43L67.0 30" fill="none" stroke="#0b7a5e" stroke-width="2"/>
-<rect x="40" y="180" width="150" height="80" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
-<text x="115" y="221.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Gyroscope</text>
-<text x="115" y="239.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">turning rate</text>
-<path d="M49.0 180L58.0 193L67.0 180" fill="none" stroke="#0b7a5e" stroke-width="2"/>
-<rect x="260" y="30" width="150" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="335" y="67.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Turn upright</text>
-<text x="335" y="85.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">find true up</text>
-<rect x="260" y="180" width="150" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="335" y="221.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Track tilt</text>
-<text x="335" y="239.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">adds up the turns</text>
-<path d="M269.0 180L278.0 193L287.0 180" fill="none" stroke="#1d4fb8" stroke-width="2"/>
-<rect x="470" y="30" width="120" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="530" y="65.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Subtract</text>
-<text x="530" y="86.9" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">gravity</text>
-<rect x="670" y="30" width="130" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="735" y="71.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Integrate</text>
-<text x="735" y="89.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">gives speed</text>
-<path d="M676.6 30L685.6 43L694.6 30" fill="none" stroke="#1d4fb8" stroke-width="2"/>
-<rect x="890" y="30" width="150" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="965" y="71.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Integrate</text>
-<text x="965" y="89.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">gives height</text>
-<path d="M899.0 30L908.0 43L917.0 30" fill="none" stroke="#1d4fb8" stroke-width="2"/>
-<rect x="670" y="180" width="130" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="735" y="215.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Move to</text>
-<text x="735" y="236.9" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">bar centre</text>
-<rect x="890" y="180" width="150" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="965" y="217.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Undo drift</text>
-<text x="965" y="235.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">over the whole rep</text>
-<rect x="890" y="320" width="170" height="86" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="975" y="351.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Rep detector</text>
-<text x="975" y="369.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">mean, lowest speed,</text>
-<text x="975" y="387.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">range of motion</text>
-<rect x="220" y="480" width="150" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="295" y="517.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Hit detector</text>
-<text x="295" y="535.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">a knock over 0.8 g?</text>
-<rect x="490" y="480" width="370" height="80" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="675" y="517.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Rest detector</text>
-<text x="675" y="535.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">is the bar quiet, and really not moving?</text>
-<path d="M212 81L224 59" stroke="#14181f" stroke-width="2.4"/>
-<text x="225" y="92.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">48</text>
-<path d="M212 231L224 209" stroke="#14181f" stroke-width="2.4"/>
-<text x="225" y="242.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">48</text>
-<text x="320" y="150.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">tilt</text>
-<text x="628" y="55.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">accel.</text>
-<text x="842" y="55.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">speed</text>
-<text x="748" y="145.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="start">speed</text>
-<text x="842" y="205.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">speed</text>
-<text x="978" y="150.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="start">height</text>
-<text x="978" y="291.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="start">corrected</text>
-<text x="638" y="333.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="start">turn rate, tilt</text>
-<circle cx="832" cy="220" r="6" fill="#14181f"/>
-<text x="820" y="385.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">speed</text>
-<text x="980" y="507.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">height</text>
-<text x="66" y="507.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">motion</text>
-<circle cx="180" cy="520" r="6" fill="#14181f"/>
-<text x="280" y="427.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">motion</text>
-<text x="300" y="619.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">turning rate</text>
-<text x="430" y="509.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">just hit</text>
-<text x="430" y="367.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="middle">at rest: level the tilt</text>
-<text x="632" y="445.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="start">at rest: speed = 0</text>
-<text x="874" y="433.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="start">at rest: correct the rep</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1624 632" width="1624" height="632" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">From motion to bar speed</title>
+<desc id="d">Block diagram of Rest and hit detector, Motion sensor, Track tilt, Remove gravity, Add up speed, Move to bar centre, Add up height, Undo drift, Rep detector.</desc>
+<defs>
+<marker id="a-digital" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3A414A"/></marker>
+<marker id="a-analog" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3B777C"/></marker>
+<marker id="a-power" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#A5574D"/></marker>
+<marker id="a-rf" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#735F9C"/></marker>
+</defs>
+<rect width="1624" height="632" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="20" font-weight="700" fill="#1B1F24">From motion to bar speed</text>
+<g transform="translate(0 32)">
+<path d="M116 168V112" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="126" y="144.5" font-size="13" font-weight="700" fill="#3A414A" text-anchor="start">Raw motion</text>
+<path d="M192 204H320" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="256" y="196" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Turn rate</text>
+<path d="M192 340H320" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="256" y="332" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Acceleration</text>
+<path d="M404 240V296" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="414" y="272.5" font-size="13" font-weight="700" fill="#3A414A" text-anchor="start">Tilt</text>
+<path d="M488 340H616" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="552" y="332" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Motion only</text>
+<path d="M760 340H852" fill="none" stroke="#3A414A" stroke-width="2"/>
+<path d="M852 340H880" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<path d="M852 340V452H880" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<circle cx="852" cy="340" r="4.5" fill="#3A414A"/>
+<text x="806" y="332" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Speed</text>
+<path d="M1072 340H1192" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="1146" y="332" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Speed</text>
+<path d="M1072 436H1100V368H1192" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="1146" y="360" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Height</text>
+<path d="M1336 340H1448" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="1392" y="332" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">Corrected</text>
+<path d="M649.9 296V112" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="659.9" y="144.5" font-size="13" font-weight="700" fill="#3A414A" text-anchor="start">Speed</text>
+<path d="M404 112V168" fill="none" stroke="#3B777C" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#a-analog)"/>
+<text x="414" y="144.5" font-size="13" font-weight="700" fill="#3B777C" text-anchor="start">Level it</text>
+<path d="M726.1 112V296" fill="none" stroke="#3B777C" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#a-analog)"/>
+<text x="736.1" y="272.5" font-size="13" font-weight="700" fill="#3B777C" text-anchor="start">Set to 0</text>
+<path d="M1264 112V296" fill="none" stroke="#3B777C" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#a-analog)"/>
+<text x="1274" y="272.5" font-size="13" font-weight="700" fill="#3B777C" text-anchor="start">Correct the rep</text>
+<rect x="40" y="40" width="1296" height="72" fill="#EDC8C1" stroke="#AB645A" stroke-width="2"/><text x="688" y="74" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Rest and hit detector</text>
+<text x="688" y="92" font-size="12" fill="#1B1F24" text-anchor="middle">Is the bar quiet, really stopped, or just knocked?</text>
+<rect x="40" y="168" width="152" height="216" fill="#C5DCC6" stroke="#5F8A66" stroke-width="2"/><text x="116" y="274" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Motion sensor</text>
+<text x="116" y="292" font-size="12" fill="#1B1F24" text-anchor="middle">Gyro, accelerometer</text>
+<rect x="320" y="168" width="168" height="72" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="404" y="202" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Track tilt</text>
+<text x="404" y="220" font-size="12" fill="#1B1F24" text-anchor="middle">Adds up the turns</text>
+<rect x="320" y="296" width="168" height="88" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="404" y="338" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Remove gravity</text>
+<text x="404" y="356" font-size="12" fill="#1B1F24" text-anchor="middle">Uses true up</text>
+<rect x="616" y="296" width="144" height="88" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="688" y="338" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Add up speed</text>
+<text x="688" y="356" font-size="12" fill="#1B1F24" text-anchor="middle">From acceleration</text>
+<rect x="880" y="296" width="192" height="88" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="976" y="338" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Move to bar centre</text>
+<text x="976" y="356" font-size="12" fill="#1B1F24" text-anchor="middle">Pod sits to one side</text>
+<rect x="880" y="416" width="192" height="72" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="976" y="450" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Add up height</text>
+<text x="976" y="468" font-size="12" fill="#1B1F24" text-anchor="middle">From speed</text>
+<rect x="1192" y="296" width="144" height="88" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="1264" y="338" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Undo drift</text>
+<text x="1264" y="356" font-size="12" fill="#1B1F24" text-anchor="middle">Over the whole rep</text>
+<rect x="1448" y="296" width="136" height="88" fill="#C6DDF2" stroke="#5B87AE" stroke-width="2"/><text x="1516" y="338" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Rep detector</text>
+<text x="1516" y="356" font-size="12" fill="#1B1F24" text-anchor="middle">Speed and range</text>
+<rect x="40" y="520" width="16" height="16" fill="#B9C9DE" stroke="#56708F" stroke-width="1.5"/>
+<text x="64" y="532.5" font-size="12" fill="#1B1F24">Calculation</text>
+<rect x="150" y="520" width="16" height="16" fill="#C5DCC6" stroke="#5F8A66" stroke-width="1.5"/>
+<text x="174" y="532.5" font-size="12" fill="#1B1F24">Sensor</text>
+<rect x="234.1" y="520" width="16" height="16" fill="#C6DDF2" stroke="#5B87AE" stroke-width="1.5"/>
+<text x="258.1" y="532.5" font-size="12" fill="#1B1F24">Result</text>
+<rect x="315.4" y="520" width="16" height="16" fill="#EDC8C1" stroke="#AB645A" stroke-width="1.5"/>
+<text x="339.4" y="532.5" font-size="12" fill="#1B1F24">Detector</text>
+<path d="M40 552h32" stroke="#3A414A" stroke-width="2"/>
+<text x="80" y="556.5" font-size="12" fill="#1B1F24">Data</text>
+<path d="M126.4 552h32" stroke="#3B777C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="166.4" y="556.5" font-size="12" fill="#1B1F24">Correction at rest</text>
+</g>
+</svg>

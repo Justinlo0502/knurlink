@@ -1,0 +1,23 @@
+{
+  "title": "The path of a sample",
+  "blocks": [
+    {"id": "s", "name": "Motion sensor", "desc": "6 axes, 16 bits each", "kind": "sensor", "at": [0, 0]},
+    {"id": "q", "name": "Sample buffer", "desc": "Inside the sensor", "kind": "memory", "at": [1, 0]},
+    {"id": "c", "name": "Clip check", "desc": "Close to 32 g?", "kind": "controller", "at": [2, 0], "span": [1, 3]},
+    {"id": "a", "name": "Average", "desc": "Every 4 samples", "kind": "controller", "at": [3, 0]},
+    {"id": "p", "name": "Packer", "desc": "16 samples per block", "kind": "controller", "at": [4, 0]},
+    {"id": "f", "name": "Flash log", "desc": "12 minutes", "kind": "memory", "at": [4, 1]},
+    {"id": "v", "name": "Live speed filter", "desc": "Finds the reps", "kind": "controller", "at": [4, 2]},
+    {"id": "r", "name": "Bluetooth radio", "desc": "To the phone", "kind": "radio", "at": [5, 0], "span": [1, 3]}
+  ],
+  "links": [
+    {"from": "s", "to": "q", "label": "833 per s"},
+    {"from": "q", "to": "c", "label": "I2C"},
+    {"from": "c", "to": "a", "label": "833 per s"},
+    {"from": "a", "to": ["p", "f", "v"], "label": "208 per s"},
+    {"from": "c", "to": "v", "label": "Clipped: mark this rep", "type": "analog"},
+    {"from": "p", "to": "r", "label": "Live motion"},
+    {"from": "f", "to": "r", "label": "Set, after it ends"},
+    {"from": "v", "to": "r", "label": "Rep result"}
+  ]
+}

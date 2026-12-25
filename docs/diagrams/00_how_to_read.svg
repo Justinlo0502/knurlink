@@ -1,93 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 570" width="1120" height="570" role="img" aria-label="Key to the diagrams: line styles, block colours and symbols" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>Key to the diagrams: line styles, block colours and symbols</title><rect width="1120" height="570" fill="#ffffff"/><path d="M196 72L184 78L184 66Z" fill="#14181f"/>
-<path d="M68 72L186 72" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M196 152L179 161L179 143Z" fill="#14181f"/>
-<path d="M68 152L181 152" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M196 232L184 238L184 226Z" fill="#1550e0"/>
-<path d="M68 232L186 232" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M196 312L181 320L181 304Z" fill="#d23a16"/>
-<path d="M68 312L183 312" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
-<path d="M196 392L184 398L184 386Z" fill="#0a86b5"/>
-<path d="M68 392L186 392" fill="none" stroke="#0a86b5" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round"/>
-<path d="M196 472L184 478L184 466Z" fill="#6b7380"/>
-<path d="M68 472L186 472" fill="none" stroke="#6b7380" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 6" stroke-linecap="round"/>
-<path d="M690 351L716 351" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M690 376L716 376" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M747 393L753 405L741 405Z" fill="#1550e0"/>
-<path d="M747 424L747 403" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M778 363.5L800 363.5" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M700 462L794 462" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M747 438L747 486" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M700 520L794 520" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M747 500L747 540" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<text x="24" y="32.4" font-size="18" font-weight="700" fill="#14181f" text-anchor="start">Lines</text>
-<rect x="24" y="52" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="46" y="78.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">A</text>
-<rect x="196" y="52" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="218" y="78.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">B</text>
-<text x="262" y="68.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="start">One wire</text>
-<text x="262" y="89.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">One signal: high or low</text>
-<rect x="24" y="132" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="46" y="158.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">A</text>
-<rect x="196" y="132" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="218" y="158.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">B</text>
-<path d="M126.0 163.0L138.0 141.0" stroke="#14181f" stroke-width="2.4"/>
-<text x="139" y="174.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">4</text>
-<text x="262" y="148.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="start">Bus</text>
-<text x="262" y="169.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">Wires that work together. The number counts wires, or bits</text>
-<rect x="24" y="212" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="46" y="238.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">A</text>
-<rect x="196" y="212" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="218" y="238.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">B</text>
-<text x="262" y="228.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="start">Control</text>
-<text x="262" y="249.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">Tells a block what to do, carries no data</text>
-<rect x="24" y="292" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="46" y="318.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">A</text>
-<rect x="196" y="292" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="218" y="318.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">B</text>
-<text x="262" y="308.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="start">Power</text>
-<text x="262" y="329.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">Supplies energy, not information</text>
-<rect x="24" y="372" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="46" y="398.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">A</text>
-<rect x="196" y="372" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="218" y="398.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">B</text>
-<text x="262" y="388.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="start">Radio</text>
-<text x="262" y="409.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">Bluetooth, no wire at all</text>
-<rect x="24" y="452" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="46" y="478.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">A</text>
-<rect x="196" y="452" width="44" height="40" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="218" y="478.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">B</text>
-<text x="262" y="468.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="start">Physical</text>
-<text x="262" y="489.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">A force, or something a person does</text>
-<text x="700" y="32.4" font-size="18" font-weight="700" fill="#14181f" text-anchor="start">Block colours</text>
-<rect x="700" y="50" width="94" height="58" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
-<text x="747" y="84.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Sensor</text>
-<rect x="802" y="50" width="94" height="58" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="849" y="84.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Processing</text>
-<rect x="904" y="50" width="94" height="58" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
-<text x="951" y="84.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Memory</text>
-<rect x="1006" y="50" width="94" height="58" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
-<text x="1053" y="84.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Power</text>
-<rect x="700" y="122" width="94" height="58" rx="7" fill="#c8efff" stroke="#0a6f96" stroke-width="2.4"/>
-<text x="747" y="156.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Radio</text>
-<rect x="802" y="122" width="94" height="58" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
-<text x="849" y="156.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Phone app</text>
-<rect x="904" y="122" width="94" height="58" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="951" y="147.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Connector</text>
-<text x="951" y="164.9" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">or button</text>
-<rect x="1006" y="122" width="94" height="58" rx="7" fill="#e4e6ea" stroke="#4c5460" stroke-width="2.4"/>
-<text x="1053" y="147.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Outside</text>
-<text x="1053" y="164.9" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">world</text>
-<text x="700" y="224.4" font-size="18" font-weight="700" fill="#14181f" text-anchor="start">Symbols</text>
-<rect x="700" y="242" width="94" height="58" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="747" y="280.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">Block</text>
-<path d="M738.0 242L747.0 255L756.0 242" fill="none" stroke="#1d4fb8" stroke-width="2"/>
-<text x="818" y="267.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Triangle: runs on a clock</text>
-<text x="818" y="287.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">It acts at each tick</text>
-<path d="M716 326L778 346V381L716 401Z" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4" stroke-linejoin="round"/>
-<text x="725" y="356.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">0</text>
-<text x="725" y="381.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">1</text>
-<text x="818" y="359.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Multiplexer: picks one input</text>
-<text x="818" y="379.0" font-size="14" font-weight="500" fill="#3a424e" text-anchor="start">The blue control line chooses which</text>
-<circle cx="747" cy="462" r="4.5" fill="#14181f"/>
-<text x="818" y="467.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Dot: the lines are joined</text>
-<text x="818" y="525.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">No dot: they only cross</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 504" width="1024" height="504" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">How to read the diagrams</title>
+<desc id="d">Block diagram of Temperature probe, Battery cell, Regulator, Processor, Motion sensor, Display, Phone.</desc>
+<defs>
+<marker id="a-digital" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3A414A"/></marker>
+<marker id="a-analog" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3B777C"/></marker>
+<marker id="a-power" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#A5574D"/></marker>
+<marker id="a-rf" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#735F9C"/></marker>
+</defs>
+<rect width="1024" height="504" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="20" font-weight="700" fill="#1B1F24">How to read the diagrams</text>
+<g transform="translate(0 32)">
+<path d="M248 84H408" fill="none" stroke="#3B777C" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#a-analog)"/>
+<text x="328" y="76" font-size="13" font-weight="700" fill="#3B777C" text-anchor="middle">Changing voltage</text>
+<path d="M584 84H804" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)"/>
+<path d="M804 84H832" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<path d="M804 84V220H832" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<circle cx="804" cy="84" r="4.5" fill="#3A414A"/>
+<text x="708" y="76" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">One bus, dot = joined</text>
+<path d="M248 220H408" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="328" y="212" font-size="13" font-weight="700" fill="#A5574D" text-anchor="middle">Power in</text>
+<path d="M496 184V128" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="506" y="160.5" font-size="13" font-weight="700" fill="#A5574D" text-anchor="start">3V3</text>
+<path d="M584 112H612V324H832" fill="none" stroke="#735F9C" stroke-width="2" stroke-dasharray="2 4" marker-start="url(#a-rf)" marker-end="url(#a-rf)"/>
+<text x="708" y="316" font-size="13" font-weight="700" fill="#735F9C" text-anchor="middle">Bluetooth</text>
+<rect x="40" y="40" width="208" height="88" fill="#C5DCC6" stroke="#5F8A66" stroke-width="2"/><text x="144" y="82" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Temperature probe</text>
+<text x="144" y="100" font-size="12" fill="#1B1F24" text-anchor="middle">Colour shows the kind of part</text>
+<rect x="40" y="184" width="208" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="144" y="218" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Battery cell</text>
+<text x="144" y="236" font-size="12" fill="#1B1F24" text-anchor="middle">White means off the board</text>
+<rect x="408" y="184" width="176" height="72" fill="#EDC8C1" stroke="#AB645A" stroke-width="2"/><text x="496" y="218" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Regulator</text>
+<text x="496" y="236" font-size="12" fill="#1B1F24" text-anchor="middle">Red parts handle power</text>
+<rect x="408" y="40" width="176" height="88" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="496" y="82" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Processor</text>
+<text x="496" y="100" font-size="12" fill="#1B1F24" text-anchor="middle">Each block is one part</text>
+<rect x="832" y="40" width="152" height="88" fill="#C5DCC6" stroke="#5F8A66" stroke-width="2"/><text x="908" y="82" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Motion sensor</text>
+<text x="908" y="100" font-size="12" fill="#1B1F24" text-anchor="middle">Shares the bus</text>
+<rect x="832" y="184" width="152" height="72" fill="#C6DDF2" stroke="#5B87AE" stroke-width="2"/><text x="908" y="218" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Display</text>
+<text x="908" y="236" font-size="12" fill="#1B1F24" text-anchor="middle">Shares the bus</text>
+<rect x="832" y="288" width="152" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="908" y="322" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Phone</text>
+<text x="908" y="340" font-size="12" fill="#1B1F24" text-anchor="middle">No wire at all</text>
+<rect x="40" y="392" width="16" height="16" fill="#B9C9DE" stroke="#56708F" stroke-width="1.5"/>
+<text x="64" y="404.5" font-size="12" fill="#1B1F24">Controller</text>
+<rect x="140.4" y="392" width="16" height="16" fill="#C5DCC6" stroke="#5F8A66" stroke-width="1.5"/>
+<text x="164.4" y="404.5" font-size="12" fill="#1B1F24">Sensor</text>
+<rect x="224.5" y="392" width="16" height="16" fill="#C6DDF2" stroke="#5B87AE" stroke-width="1.5"/>
+<text x="248.5" y="404.5" font-size="12" fill="#1B1F24">Display / UI</text>
+<rect x="337.6" y="392" width="16" height="16" fill="#EDC8C1" stroke="#AB645A" stroke-width="1.5"/>
+<text x="361.6" y="404.5" font-size="12" fill="#1B1F24">Power</text>
+<rect x="419" y="392" width="16" height="16" fill="#FFFFFF" stroke="#7B838D" stroke-width="1.5"/>
+<text x="443" y="404.5" font-size="12" fill="#1B1F24">Off-board</text>
+<path d="M40 424h32" stroke="#3A414A" stroke-width="2"/>
+<text x="80" y="428.5" font-size="12" fill="#1B1F24">Digital</text>
+<path d="M138.6 424h32" stroke="#3B777C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="178.6" y="428.5" font-size="12" fill="#1B1F24">Analog</text>
+<path d="M238.7 424h32" stroke="#A5574D" stroke-width="3.5"/>
+<text x="278.7" y="428.5" font-size="12" fill="#1B1F24">Power</text>
+<path d="M336.2 424h32" stroke="#735F9C" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="376.2" y="428.5" font-size="12" fill="#1B1F24">RF</text>
+</g>
+</svg>

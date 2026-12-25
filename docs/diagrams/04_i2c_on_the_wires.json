@@ -1,0 +1,14 @@
+{
+  "title": "What an I2C message looks like",
+  "blocks": [
+    {"id": "a", "name": "Start", "desc": "Data falls, clock high", "kind": "controller", "at": [0, 0]},
+    {"id": "b", "name": "Address", "desc": "0x6A = 1101010", "kind": "controller", "at": [1, 0]},
+    {"id": "c", "name": "Write", "desc": "Bit is 0", "kind": "controller", "at": [2, 0]},
+    {"id": "d", "name": "Acknowledge", "desc": "Sensor pulls data low", "kind": "sensor", "at": [3, 0]}
+  ],
+  "links": [
+    {"from": "a", "to": "b", "label": "7 bits"},
+    {"from": "b", "to": "c", "label": "1 bit"},
+    {"from": "c", "to": "d", "label": "1 bit"}
+  ]
+}

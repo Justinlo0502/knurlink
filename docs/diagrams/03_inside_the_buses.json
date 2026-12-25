@@ -1,0 +1,25 @@
+{
+  "title": "Inside each bus, wire by wire",
+  "blocks": [
+    {"id": "a", "name": "Processor", "desc": "First pod", "kind": "controller", "at": [0, 0]},
+    {"id": "a2", "name": "Motion sensor", "desc": "LSM6DSO32", "kind": "sensor", "at": [1, 0]},
+    {"id": "b", "name": "Processor", "desc": "Custom board", "kind": "controller", "at": [0, 1]},
+    {"id": "b2", "name": "Motion sensor", "desc": "BMI270", "kind": "sensor", "at": [1, 1]},
+    {"id": "c", "name": "Processor", "desc": "Both boards", "kind": "controller", "at": [0, 2]},
+    {"id": "c2", "name": "Flash memory", "desc": "Four data wires", "kind": "memory", "at": [1, 2]}
+  ],
+  "links": [
+    {"from": "a", "to": "a2", "label": "I2C clock (SCL)"},
+    {"from": "a", "to": "a2", "label": "I2C data (SDA)", "dir": "both"},
+    {"from": "b", "to": "b2", "label": "SPI chip select (CS)"},
+    {"from": "b", "to": "b2", "label": "SPI clock (SCK)"},
+    {"from": "b", "to": "b2", "label": "SPI data out (MOSI)"},
+    {"from": "b2", "to": "b", "label": "SPI data in (MISO)"},
+    {"from": "c", "to": "c2", "label": "QSPI chip select (CS)"},
+    {"from": "c", "to": "c2", "label": "QSPI clock (SCK)"},
+    {"from": "c", "to": "c2", "label": "QSPI data 0 (IO0)", "dir": "both"},
+    {"from": "c", "to": "c2", "label": "QSPI data 1 (IO1)", "dir": "both"},
+    {"from": "c", "to": "c2", "label": "QSPI data 2 (IO2)", "dir": "both"},
+    {"from": "c", "to": "c2", "label": "QSPI data 3 (IO3)", "dir": "both"}
+  ]
+}

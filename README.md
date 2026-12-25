@@ -4,7 +4,7 @@ Knurlink is a small pod that straps onto a barbell just inside the plates and ta
 
 **Status: design stage.** Nothing has been built or measured yet.
 
-![The bar moves the pod, the pod measures and sends over Bluetooth, the phone app shows speed and effort to the lifter](docs/diagrams/01_system.svg)
+![The lifter moves the bar, the pod measures it and sends data over Bluetooth, and the phone app shows speed and effort to the lifter](docs/diagrams/01_system.svg)
 
 ## Documentation
 
