@@ -9,6 +9,7 @@ Knurlink is a small pod that straps onto a barbell just inside the plates and ta
 ## Documentation
 
 - [Block diagrams](docs/block-diagrams.md): the hardware, the buses, the firmware and the app, one idea per diagram.
+- [3D model](docs/3d-model/README.md): the Velcro strap pod, with pictures and printable files.
 
 ## Two hardware versions
 
