@@ -1,68 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-label="First pod: a XIAO nRF52840 board and an Adafruit 4692 sensor board joined by an I2C bus and one interrupt wire" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>First pod: a XIAO nRF52840 board and an Adafruit 4692 sensor board joined by an I2C bus and one interrupt wire</title><rect width="1120" height="520" fill="#ffffff"/><rect x="24" y="24" width="246" height="260" rx="14" fill="#f5f6f8" stroke="#9aa2ad" stroke-width="1.6" stroke-dasharray="7 5"/>
-<rect x="440" y="24" width="656" height="350" rx="14" fill="#f5f6f8" stroke="#9aa2ad" stroke-width="1.6" stroke-dasharray="7 5"/>
-<path d="M480 116.5L463 125.5L463 107.5Z" fill="#14181f"/>
-<path d="M244 116.5L261 107.5L261 125.5Z" fill="#14181f"/>
-<path d="M259 116.5L465 116.5" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M480 176L468 182L468 170Z" fill="#14181f"/>
-<path d="M244 176L470 176" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M860 105L843 114L843 96Z" fill="#14181f"/>
-<path d="M690 105L707 96L707 114Z" fill="#14181f"/>
-<path d="M705 105L845 105" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M860 207L843 216L843 198Z" fill="#14181f"/>
-<path d="M690 207L707 198L707 216Z" fill="#14181f"/>
-<path d="M705 207L845 207" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M860 319L843 328L843 310Z" fill="#14181f"/>
-<path d="M650 244L659 261L641 261Z" fill="#14181f"/>
-<path d="M650 259L650 319L845 319" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M530 306L521 289L539 289Z" fill="#14181f"/>
-<path d="M530 244L530 291" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M480 218L468 224L468 212Z" fill="#14181f"/>
-<path d="M244 453L400 453L400 218L470 218" fill="none" stroke="#14181f" stroke-width="2" stroke-linejoin="round"/>
-<path d="M1050 453L1062 447L1062 459Z" fill="#0a86b5"/>
-<path d="M1050 207L1062 201L1062 213Z" fill="#0a86b5"/>
-<path d="M1060 207L1078 207L1078 453L1060 453" fill="none" stroke="#0a86b5" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round"/>
-<text x="40" y="49.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="start">Adafruit 4692 board</text>
-<text x="456" y="49.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="start">Seeed XIAO nRF52840 board</text>
-<rect x="50" y="74" width="194" height="170" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
-<text x="147" y="142.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Motion sensor</text>
-<text x="147" y="160.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">LSM6DSO32</text>
-<text x="147" y="178.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">32 g, 2000 deg/s</text>
-<text x="147" y="196.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">833 samples/s</text>
-<path d="M64.28 74L73.28 87L82.28 74" fill="none" stroke="#0b7a5e" stroke-width="2"/>
-<rect x="480" y="74" width="210" height="170" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="585" y="142.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Processor</text>
-<text x="585" y="160.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">nRF52840</text>
-<text x="585" y="178.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">ARM Cortex-M4F</text>
-<text x="585" y="196.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">64 MHz</text>
-<path d="M496.2 74L505.2 87L514.2 74" fill="none" stroke="#1d4fb8" stroke-width="2"/>
-<rect x="860" y="74" width="190" height="62" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
-<text x="955" y="102.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Flash memory</text>
-<text x="955" y="120.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">P25Q16H, 2 MB</text>
-<rect x="860" y="176" width="190" height="62" rx="7" fill="#c8efff" stroke="#0a6f96" stroke-width="2.4"/>
-<text x="955" y="204.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Bluetooth radio</text>
-<text x="955" y="222.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">inside the nRF52840</text>
-<rect x="860" y="288" width="190" height="62" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="955" y="316.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">USB-C socket</text>
-<text x="955" y="334.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">charge and program</text>
-<rect x="480" y="306" width="100" height="46" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="530" y="334.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="middle">LEDs</text>
-<rect x="50" y="420" width="194" height="66" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="147" y="450.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Push button</text>
-<text x="147" y="468.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">start and stop</text>
-<rect x="860" y="422" width="190" height="62" rx="7" fill="#ffd6e8" stroke="#b82068" stroke-width="2.4"/>
-<text x="955" y="459.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Phone app</text>
-<path d="M349 127.5L361 105.5" stroke="#14181f" stroke-width="2.4"/>
-<text x="362" y="138.5" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="355" y="97.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">I²C: SDA, SCL</text>
-<text x="355" y="165.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">INT1: data is ready</text>
-<path d="M769 116L781 94" stroke="#14181f" stroke-width="2.4"/>
-<text x="782" y="127.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">6</text>
-<text x="775" y="87.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">quad SPI</text>
-<text x="775" y="193.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">on-chip bus</text>
-<path d="M754 330L766 308" stroke="#14181f" stroke-width="2.4"/>
-<text x="767" y="341.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="760" y="301.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">USB: D+, D−</text>
-<path d="M524 279L536 257" stroke="#14181f" stroke-width="2.4"/>
-<text x="543" y="275.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="start">3</text>
-<text x="322" y="443.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">low when pressed</text>
-<text x="1066" y="403.0" font-size="14" font-weight="500" fill="#0a86b5" text-anchor="end">Bluetooth LE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 672" width="1280" height="672" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">First pod</title>
+<desc id="d">Block diagram of LSM6DSO32, Push button, USB host, nRF52840, P25Q16H, LEDs, Phone, Li-Po cell, Slide switch, Regulator.</desc>
+<defs>
+<marker id="a-digital" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3A414A"/></marker>
+<marker id="a-analog" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3B777C"/></marker>
+<marker id="a-power" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#A5574D"/></marker>
+<marker id="a-rf" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#735F9C"/></marker>
+</defs>
+<rect width="1280" height="672" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="20" font-weight="700" fill="#1B1F24">First pod</text>
+<g transform="translate(0 32)">
+<rect x="524" y="40" width="448" height="488" fill="#F8F9FA" stroke="#6B7480" stroke-width="1.5"/><text x="536" y="61" font-size="13" font-weight="700" fill="#1B1F24">Seeed XIAO nRF52840 board</text>
+<path d="M544 114H440" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="482" y="106" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">I2C</text>
+<path d="M440 142H544" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="482" y="134" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">INT1</text>
+<path d="M440 240H544" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="482" y="232" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">GPIO</text>
+<path d="M440 344H544" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="482" y="336" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">USB</text>
+<path d="M720 128H816" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="768" y="120" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">QSPI</text>
+<path d="M720 240H816" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="768" y="232" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">GPIO</text>
+<path d="M720 344H1104" fill="none" stroke="#735F9C" stroke-width="2" stroke-dasharray="2 4" marker-start="url(#a-rf)" marker-end="url(#a-rf)"/>
+<text x="1038" y="336" font-size="13" font-weight="700" fill="#735F9C" text-anchor="middle">Bluetooth LE</text>
+<path d="M192 472H288" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="240" y="464" font-size="13" font-weight="700" fill="#A5574D" text-anchor="middle">VBAT</text>
+<path d="M440 472H544" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="482" y="464" font-size="13" font-weight="700" fill="#A5574D" text-anchor="middle">VBAT</text>
+<path d="M632 436V380" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="642" y="412.5" font-size="13" font-weight="700" fill="#A5574D" text-anchor="start">3V3</text>
+<rect x="288" y="84" width="152" height="88" fill="#C5DCC6" stroke="#5F8A66" stroke-width="2"/><text x="364" y="126" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">LSM6DSO32</text>
+<text x="364" y="144" font-size="12" fill="#1B1F24" text-anchor="middle">Motion sensor board</text>
+<rect x="288" y="204" width="152" height="72" fill="#C6DDF2" stroke="#5B87AE" stroke-width="2"/><text x="364" y="238" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Push button</text>
+<text x="364" y="256" font-size="12" fill="#1B1F24" text-anchor="middle">Start and stop</text>
+<rect x="288" y="308" width="152" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="364" y="342" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">USB host</text>
+<text x="364" y="360" font-size="12" fill="#1B1F24" text-anchor="middle">Computer or charger</text>
+<rect x="544" y="84" width="176" height="296" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="632" y="230" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">nRF52840</text>
+<text x="632" y="248" font-size="12" fill="#1B1F24" text-anchor="middle">Processor and Bluetooth</text>
+<rect x="816" y="84" width="136" height="88" fill="#E8C9D8" stroke="#9C6480" stroke-width="2"/><text x="884" y="126" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">P25Q16H</text>
+<text x="884" y="144" font-size="12" fill="#1B1F24" text-anchor="middle">2 MB flash</text>
+<rect x="816" y="204" width="136" height="72" fill="#C6DDF2" stroke="#5B87AE" stroke-width="2"/><text x="884" y="238" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">LEDs</text>
+<text x="884" y="256" font-size="12" fill="#1B1F24" text-anchor="middle">Status light</text>
+<rect x="1104" y="308" width="136" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="1172" y="342" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Phone</text>
+<text x="1172" y="360" font-size="12" fill="#1B1F24" text-anchor="middle">Runs the app</text>
+<rect x="40" y="436" width="152" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="116" y="470" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Li-Po cell</text>
+<text x="116" y="488" font-size="12" fill="#1B1F24" text-anchor="middle">150 mAh, protected</text>
+<rect x="288" y="436" width="152" height="72" fill="#EDC8C1" stroke="#AB645A" stroke-width="2"/><text x="364" y="470" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Slide switch</text>
+<text x="364" y="488" font-size="12" fill="#1B1F24" text-anchor="middle">Cuts off the cell</text>
+<rect x="544" y="436" width="176" height="72" fill="#EDC8C1" stroke="#AB645A" stroke-width="2"/><text x="632" y="470" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Regulator</text>
+<text x="632" y="488" font-size="12" fill="#1B1F24" text-anchor="middle">3.3 V supply</text>
+<rect x="40" y="560" width="16" height="16" fill="#B9C9DE" stroke="#56708F" stroke-width="1.5"/>
+<text x="64" y="572.5" font-size="12" fill="#1B1F24">Controller</text>
+<rect x="140.4" y="560" width="16" height="16" fill="#C5DCC6" stroke="#5F8A66" stroke-width="1.5"/>
+<text x="164.4" y="572.5" font-size="12" fill="#1B1F24">Sensor</text>
+<rect x="224.5" y="560" width="16" height="16" fill="#C6DDF2" stroke="#5B87AE" stroke-width="1.5"/>
+<text x="248.5" y="572.5" font-size="12" fill="#1B1F24">Display / UI</text>
+<rect x="337.6" y="560" width="16" height="16" fill="#E8C9D8" stroke="#9C6480" stroke-width="1.5"/>
+<text x="361.6" y="572.5" font-size="12" fill="#1B1F24">Memory</text>
+<rect x="428.3" y="560" width="16" height="16" fill="#EDC8C1" stroke="#AB645A" stroke-width="1.5"/>
+<text x="452.3" y="572.5" font-size="12" fill="#1B1F24">Power</text>
+<rect x="509.7" y="560" width="16" height="16" fill="#FFFFFF" stroke="#7B838D" stroke-width="1.5"/>
+<text x="533.7" y="572.5" font-size="12" fill="#1B1F24">Off-board</text>
+<path d="M40 592h32" stroke="#3A414A" stroke-width="2"/>
+<text x="80" y="596.5" font-size="12" fill="#1B1F24">Digital</text>
+<path d="M138.6 592h32" stroke="#A5574D" stroke-width="3.5"/>
+<text x="178.6" y="596.5" font-size="12" fill="#1B1F24">Power</text>
+<path d="M236.1 592h32" stroke="#735F9C" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="276.1" y="596.5" font-size="12" fill="#1B1F24">RF</text>
+</g>
+</svg>

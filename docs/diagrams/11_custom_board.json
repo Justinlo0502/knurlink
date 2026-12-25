@@ -1,0 +1,29 @@
+{
+  "title": "Custom board",
+  "blocks": [
+    {"id": "imu", "name": "BMI270", "desc": "Motion sensor", "kind": "sensor", "at": [1, 0]},
+    {"id": "prog", "name": "Programmer", "desc": "Loads firmware", "kind": "external", "at": [0, 1]},
+    {"id": "usb", "name": "USB4105", "desc": "USB-C socket", "kind": "transceiver", "at": [1, 2]},
+    {"id": "mcu", "name": "MDBT50Q-1MV2", "desc": "nRF52840 module", "kind": "controller", "at": [2, 0], "span": [1, 3]},
+    {"id": "flash", "name": "W25Q128", "desc": "16 MB flash", "kind": "memory", "at": [3, 0]},
+    {"id": "ui", "name": "Button and LED", "desc": "Start, stop, status", "kind": "display", "at": [3, 1]},
+    {"id": "phone", "name": "Phone", "desc": "Runs the app", "kind": "external", "at": [4, 2]},
+    {"id": "cell", "name": "Li-Po cell", "desc": "150 mAh, protected", "kind": "external", "at": [0, 3]},
+    {"id": "chg", "name": "BQ24074", "desc": "Charger", "kind": "power", "at": [1, 3]},
+    {"id": "ldo", "name": "TLV75530", "desc": "3.0 V regulator", "kind": "power", "at": [2, 3]}
+  ],
+  "links": [
+    {"from": "mcu", "to": "imu", "label": "SPI", "dir": "both"},
+    {"from": "imu", "to": "mcu", "label": "INT1, INT2"},
+    {"from": "prog", "to": "mcu", "label": "SWD", "dir": "both"},
+    {"from": "usb", "to": "mcu", "label": "USB", "dir": "both"},
+    {"from": "mcu", "to": "flash", "label": "QSPI", "dir": "both"},
+    {"from": "mcu", "to": "ui", "label": "GPIO", "dir": "both"},
+    {"from": "mcu", "to": "phone", "label": "Bluetooth LE", "type": "rf", "dir": "both"},
+    {"from": "usb", "to": "chg", "label": "5V", "type": "power"},
+    {"from": "cell", "to": "chg", "label": "VBAT", "type": "power", "dir": "both"},
+    {"from": "chg", "to": "ldo", "label": "VSYS", "type": "power"},
+    {"from": "ldo", "to": "mcu", "label": "3V0", "type": "power"}
+  ],
+  "groups": [{"name": "20 x 33 mm board", "contains": ["imu", "usb", "mcu", "flash", "ui", "chg", "ldo"]}]
+}

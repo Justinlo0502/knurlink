@@ -1,6 +1,6 @@
 # Knurlink block diagrams
 
-Every diagram uses the same lines, colours and symbols. They show the current design from 25 December 2026. Nothing has been built or measured yet.
+These diagrams show the current design from 25 December 2026. Nothing has been built or measured yet.
 
 **Basics**
 
@@ -35,6 +35,8 @@ The drawing style follows the figures in Harris and Harris, *Digital Design and 
 
 **A bus is a group of wires that act as one connection.** In hardware diagrams the number by the slash counts the wires. In data diagrams it counts the bits in each value, as the textbook does.
 
+The four board diagrams (the first pod, the custom board and the power diagram for each) use a simpler style, with a legend on each one. There, one line is one bus, and its label names it.
+
 ## The whole system
 
 ![The bar moves the pod, the pod measures and sends over Bluetooth, the phone app shows speed and effort to the lifter](diagrams/01_system.svg)
@@ -45,11 +47,11 @@ The app asks for the lifter's own call before it shows its estimate.
 
 ## The first pod, part by part
 
-![First pod: a XIAO nRF52840 board and an Adafruit 4692 sensor board joined by an I2C bus and one interrupt wire](diagrams/02_first_pod.svg)
+![First pod: the XIAO nRF52840 board linked to the motion sensor over I2C, a button, USB, the battery cell and the phone](diagrams/02_first_pod.svg)
 
 The first pod is two ready-made boards joined by three signal wires and power. The sensor talks to the processor over a two-wire I²C bus. A third wire, INT1, tells the processor that samples are waiting, so it does not have to keep asking.
 
-Wiring: SDA to D4, SCL to D5, INT1 to D2, button to D1. Power has its own diagram below.
+Wiring: SDA to D4, SCL to D5, INT1 to D2, button to D1. This shows the pod running from its cell. Charging is in the power diagram below.
 
 ## Inside each bus, wire by wire
 
@@ -67,11 +69,11 @@ Each clock tick carries one bit. The processor first sends a 7-bit address, then
 
 ## Power in the first pod
 
-![First pod power: USB charges the cell through the board, the switch isolates the cell, and a 3.3 V rail feeds the parts](diagrams/05_first_pod_power.svg)
+![First pod power: USB feeds the charger and regulator, a slide switch isolates the cell, and 3.3 V feeds the processor and sensor](diagrams/05_first_pod_power.svg)
 
 USB charges the cell, and the switch cuts the cell off completely. The switch must be on to charge. The regulator turns the changing cell voltage into a steady 3.3 V.
 
-**One wire here can break the board.** P0.14 completes the voltage divider that measures the cell. Firmware must hold it low from its first line.
+**One wire here can break the board.** The ADC line measures the cell through a voltage divider that P0.14 completes. Firmware must hold it low from its first line.
 
 ## The path of a sample
 
@@ -119,19 +121,21 @@ Effort uses three inputs: speed, the lifter's history, and the lifter's own call
 
 ## The custom board
 
-![Custom board: BMI270 sensor on SPI, flash on its own quad SPI bus, nRF52840 module in the middle, USB-C charger and 3.0 V supply below](diagrams/11_custom_board.svg)
+![Custom board: BMI270 sensor on SPI, flash on quad SPI, nRF52840 module, USB-C socket, charger and 3.0 V regulator](diagrams/11_custom_board.svg)
 
-This puts everything on one 20 × 33 mm board. The sensor moves from I²C to SPI, and memory grows from 2 to 16 MB. It is a draft with nine connections still unrouted. Order it only after the first pod gives good readings on a bar.
+This puts everything on one 20 × 33 mm board. The sensor moves from I²C to SPI, and memory grows from 2 to 16 MB. It is a draft with nine connections still unrouted. The reversed-cell protection is in the power diagram below. Order the board only after the first pod gives good readings on a bar.
 
 ## Power on the custom board
 
-![Custom board power: a power-path charger, reversed-battery protection, one 3.0 V rail, and firmware control of charging](diagrams/12_custom_board_power.svg)
+![Custom board power: USB and the protected cell feed the charger, which feeds one 3.0 V regulator for every chip](diagrams/12_custom_board_power.svg)
 
-It adds two protections that the first pod lacks. Q1 blocks a battery connected backwards, and a temperature sensor lets both the charger and the processor stop charging a hot cell.
+It adds two protections that the first pod lacks. Q1 blocks a battery connected backwards, and a temperature sensor lets both the charger and the processor stop charging a hot cell. The processor also measures the cell voltage, which is not drawn.
 
 ## Changing a diagram
 
-Edit `docs/diagrams/draw_all.py`, then run `python3 docs/diagrams/draw_all.py`. It needs Python and Pillow. It redraws every SVG and warns about overlapping text and lines that cross blocks.
+The four board diagrams are `02`, `05`, `11` and `12`. Open the `.drawio` file in [draw.io](https://app.diagrams.net), edit it, and export it over the `.svg` of the same name. The `.json` file beside it is the parts and links list it was drawn from.
+
+For the others, edit `docs/diagrams/draw_all.py`, then run `python3 docs/diagrams/draw_all.py`. It needs Python and Pillow. It redraws every SVG and warns about overlapping text and lines that cross blocks.
 
 ## Sources
 

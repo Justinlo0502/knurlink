@@ -1,99 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" width="1120" height="600" role="img" aria-label="Custom board: BMI270 sensor on SPI, flash on its own quad SPI bus, nRF52840 module in the middle, USB-C charger and 3.0 V supply below" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif"><title>Custom board: BMI270 sensor on SPI, flash on its own quad SPI bus, nRF52840 module in the middle, USB-C charger and 3.0 V supply below</title><rect width="1120" height="600" fill="#ffffff"/><rect x="20" y="20" width="1080" height="480" rx="14" fill="#f5f6f8" stroke="#9aa2ad" stroke-width="1.6" stroke-dasharray="7 5"/>
-<path d="M440 109L423 118L423 100Z" fill="#14181f"/>
-<path d="M250 109L267 100L267 118Z" fill="#14181f"/>
-<path d="M265 109L425 109" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M440 167.5L423 176.5L423 158.5Z" fill="#14181f"/>
-<path d="M250 167.5L425 167.5" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M870 115L853 124L853 106Z" fill="#14181f"/>
-<path d="M680 115L697 106L697 124Z" fill="#14181f"/>
-<path d="M695 115L855 115" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M680 216L697 207L697 225Z" fill="#14181f"/>
-<path d="M870 216L695 216" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M680 294L697 285L697 303Z" fill="#14181f"/>
-<path d="M870 294L853 303L853 285Z" fill="#14181f"/>
-<path d="M855 294L695 294" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M440 296L423 305L423 287Z" fill="#14181f"/>
-<path d="M125 396L116 379L134 379Z" fill="#14181f"/>
-<path d="M125 381L125 296L425 296" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M440 237L423 246L423 228Z" fill="#14181f"/>
-<path d="M200 237L217 228L217 246Z" fill="#14181f"/>
-<path d="M215 237L425 237" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M440 433L425 441L425 425Z" fill="#d23a16"/>
-<path d="M200 433L427 433" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
-<path d="M690 433L675 441L675 425Z" fill="#d23a16"/>
-<path d="M590 433L677 433" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
-<path d="M930 433L915 441L915 425Z" fill="#d23a16"/>
-<path d="M850 433L917 433" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
-<path d="M515 528L507 513L523 513Z" fill="#d23a16"/>
-<path d="M515 470L523 485L507 485Z" fill="#d23a16"/>
-<path d="M515 483L515 515" fill="none" stroke="#d23a16" stroke-width="4" stroke-linejoin="round"/>
-<path d="M490 320L499 337L481 337Z" fill="#14181f"/>
-<path d="M490 396L490 335" fill="none" stroke="#14181f" stroke-width="5.5" stroke-linejoin="round"/>
-<path d="M550 396L544 384L556 384Z" fill="#1550e0"/>
-<path d="M550 320L550 386" fill="none" stroke="#1550e0" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="36" y="45.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="start">Custom board</text>
-<text x="156.281" y="45.0" font-size="14" font-weight="500" fill="#4c5460" text-anchor="start">20 × 33 mm, 4 layers</text>
-<rect x="50" y="70" width="200" height="130" rx="7" fill="#c9f2e6" stroke="#0b7a5e" stroke-width="2.4"/>
-<text x="150" y="127.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Motion sensor</text>
-<text x="150" y="145.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">Bosch BMI270</text>
-<text x="150" y="163.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">16 g, 2000 deg/s</text>
-<path d="M65.0 70L74.0 83L83.0 70" fill="none" stroke="#0b7a5e" stroke-width="2"/>
-<rect x="440" y="70" width="240" height="250" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
-<text x="560" y="178.2" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Processor module</text>
-<text x="560" y="196.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">Raytac MDBT50Q-1MV2</text>
-<text x="560" y="214.9" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">nRF52840, Bluetooth,</text>
-<text x="560" y="232.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">antenna on board</text>
-<path d="M459.8 70L468.8 83L477.8 70" fill="none" stroke="#1d4fb8" stroke-width="2"/>
-<rect x="870" y="70" width="200" height="90" rx="7" fill="#e6daff" stroke="#6a3cc4" stroke-width="2.4"/>
-<text x="970" y="112.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Flash memory</text>
-<text x="970" y="130.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">W25Q128, 16 MB</text>
-<rect x="870" y="190" width="200" height="52" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="970" y="212.4" font-size="15" font-weight="700" fill="#14181f" text-anchor="middle">Crystal</text>
-<text x="970" y="230.6" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">32.768 kHz</text>
-<rect x="870" y="268" width="200" height="52" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="970" y="299.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="middle">Button and LED</text>
-<rect x="50" y="396" width="150" height="74" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="125" y="430.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">USB-C</text>
-<text x="125" y="448.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">socket</text>
-<rect x="440" y="396" width="150" height="74" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
-<text x="515" y="430.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Charger</text>
-<text x="515" y="448.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">BQ24074</text>
-<rect x="690" y="396" width="160" height="74" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
-<text x="770" y="430.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">3.0 V regulator</text>
-<text x="770" y="448.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">TLV75530</text>
-<rect x="440" y="528" width="150" height="56" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
-<text x="515" y="562.0" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Battery cell</text>
-<rect x="930" y="396" width="140" height="74" rx="7" fill="#ffd9cf" stroke="#c23b1c" stroke-width="2.4"/>
-<text x="1000" y="429.7" font-size="16" font-weight="700" fill="#14181f" text-anchor="middle">3.0 V rail</text>
-<text x="1000" y="448.2" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">feeds every chip</text>
-<path d="M339 120L351 98" stroke="#14181f" stroke-width="2.4"/>
-<text x="352" y="131.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">4</text>
-<text x="345" y="93.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">SPI</text>
-<path d="M339 178.5L351 156.5" stroke="#14181f" stroke-width="2.4"/>
-<text x="352" y="189.5" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="345" y="153.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">INT1, INT2</text>
-<path d="M769 126L781 104" stroke="#14181f" stroke-width="2.4"/>
-<text x="782" y="137.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">6</text>
-<text x="775" y="99.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">quad SPI</text>
-<path d="M769 227L781 205" stroke="#14181f" stroke-width="2.4"/>
-<text x="782" y="238.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="775" y="201.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">slow clock</text>
-<path d="M769 305L781 283" stroke="#14181f" stroke-width="2.4"/>
-<text x="782" y="316.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="775" y="279.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">press, light</text>
-<path d="M284 307L296 285" stroke="#14181f" stroke-width="2.4"/>
-<text x="297" y="318.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="290" y="281.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">USB data: D+, D−</text>
-<rect x="50" y="214" width="150" height="46" rx="7" fill="#ffefb8" stroke="#8f6a00" stroke-width="2.4"/>
-<text x="125" y="242.3" font-size="15" font-weight="700" fill="#14181f" text-anchor="middle">Program pads</text>
-<path d="M339 248L351 226" stroke="#14181f" stroke-width="2.4"/>
-<text x="352" y="259.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="middle">2</text>
-<text x="345" y="222.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="middle">SWD</text>
-<text x="320" y="421.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="middle">5 V</text>
-<text x="640" y="421.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="middle">VSYS</text>
-<text x="888" y="421.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="middle">3.0 V</text>
-<text x="530" y="517.0" font-size="14" font-weight="500" fill="#d23a16" text-anchor="start">charge and supply</text>
-<path d="M484 373L496 351" stroke="#14181f" stroke-width="2.4"/>
-<text x="503" y="369.0" font-size="14" font-weight="700" fill="#14181f" text-anchor="start">2</text>
-<text x="472" y="377.0" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">charging? USB in?</text>
-<text x="561" y="363.0" font-size="14" font-weight="500" fill="#1550e0" text-anchor="start">stop charging if hot</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 672" width="1320" height="672" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Custom board</title>
+<desc id="d">Block diagram of BMI270, Programmer, USB4105, MDBT50Q-1MV2, W25Q128, Button and LED, Phone, Li-Po cell, BQ24074, TLV75530.</desc>
+<defs>
+<marker id="a-digital" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3A414A"/></marker>
+<marker id="a-analog" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#3B777C"/></marker>
+<marker id="a-power" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#A5574D"/></marker>
+<marker id="a-rf" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L12 5L0 10z" fill="#735F9C"/></marker>
+</defs>
+<rect width="1320" height="672" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="20" font-weight="700" fill="#1B1F24">Custom board</text>
+<g transform="translate(0 32)">
+<rect x="276" y="40" width="736" height="488" fill="#F8F9FA" stroke="#6B7480" stroke-width="1.5"/><text x="288" y="61" font-size="13" font-weight="700" fill="#1B1F24">20 x 33 mm board</text>
+<path d="M552 114H432" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="492" y="106" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">SPI</text>
+<path d="M432 142H552" fill="none" stroke="#3A414A" stroke-width="2" marker-end="url(#a-digital)"/>
+<text x="492" y="134" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">INT1, INT2</text>
+<path d="M192 240H552" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="492" y="232" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">SWD</text>
+<path d="M432 344H552" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="492" y="336" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">USB</text>
+<path d="M728 128H824" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="776" y="120" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">QSPI</text>
+<path d="M728 240H824" fill="none" stroke="#3A414A" stroke-width="2" marker-start="url(#a-digital)" marker-end="url(#a-digital)"/>
+<text x="776" y="232" font-size="13" font-weight="700" fill="#3A414A" text-anchor="middle">GPIO</text>
+<path d="M728 344H1144" fill="none" stroke="#735F9C" stroke-width="2" stroke-dasharray="2 4" marker-start="url(#a-rf)" marker-end="url(#a-rf)"/>
+<text x="1078" y="336" font-size="13" font-weight="700" fill="#735F9C" text-anchor="middle">Bluetooth LE</text>
+<path d="M364 380V436" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="374" y="412.5" font-size="13" font-weight="700" fill="#A5574D" text-anchor="start">5V</text>
+<path d="M192 472H296" fill="none" stroke="#A5574D" stroke-width="3.5" marker-start="url(#a-power)" marker-end="url(#a-power)"/>
+<text x="234" y="464" font-size="13" font-weight="700" fill="#A5574D" text-anchor="middle">VBAT</text>
+<path d="M432 472H552" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="492" y="464" font-size="13" font-weight="700" fill="#A5574D" text-anchor="middle">VSYS</text>
+<path d="M640 436V380" fill="none" stroke="#A5574D" stroke-width="3.5" marker-end="url(#a-power)"/>
+<text x="650" y="412.5" font-size="13" font-weight="700" fill="#A5574D" text-anchor="start">3V0</text>
+<rect x="296" y="84" width="136" height="88" fill="#C5DCC6" stroke="#5F8A66" stroke-width="2"/><text x="364" y="126" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">BMI270</text>
+<text x="364" y="144" font-size="12" fill="#1B1F24" text-anchor="middle">Motion sensor</text>
+<rect x="40" y="204" width="152" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="116" y="238" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Programmer</text>
+<text x="116" y="256" font-size="12" fill="#1B1F24" text-anchor="middle">Loads firmware</text>
+<rect x="296" y="308" width="136" height="72" fill="#D3D7DC" stroke="#6E7884" stroke-width="2"/><text x="364" y="342" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">USB4105</text>
+<text x="364" y="360" font-size="12" fill="#1B1F24" text-anchor="middle">USB-C socket</text>
+<rect x="552" y="84" width="176" height="296" fill="#B9C9DE" stroke="#56708F" stroke-width="2"/><text x="640" y="230" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">MDBT50Q-1MV2</text>
+<text x="640" y="248" font-size="12" fill="#1B1F24" text-anchor="middle">nRF52840 module</text>
+<rect x="824" y="84" width="168" height="88" fill="#E8C9D8" stroke="#9C6480" stroke-width="2"/><text x="908" y="126" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">W25Q128</text>
+<text x="908" y="144" font-size="12" fill="#1B1F24" text-anchor="middle">16 MB flash</text>
+<rect x="824" y="204" width="168" height="72" fill="#C6DDF2" stroke="#5B87AE" stroke-width="2"/><text x="908" y="238" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Button and LED</text>
+<text x="908" y="256" font-size="12" fill="#1B1F24" text-anchor="middle">Start, stop, status</text>
+<rect x="1144" y="308" width="136" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="1212" y="342" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Phone</text>
+<text x="1212" y="360" font-size="12" fill="#1B1F24" text-anchor="middle">Runs the app</text>
+<rect x="40" y="436" width="152" height="72" fill="#FFFFFF" stroke="#7B838D" stroke-width="2"/><text x="116" y="470" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">Li-Po cell</text>
+<text x="116" y="488" font-size="12" fill="#1B1F24" text-anchor="middle">150 mAh, protected</text>
+<rect x="296" y="436" width="136" height="72" fill="#EDC8C1" stroke="#AB645A" stroke-width="2"/><text x="364" y="470" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">BQ24074</text>
+<text x="364" y="488" font-size="12" fill="#1B1F24" text-anchor="middle">Charger</text>
+<rect x="552" y="436" width="176" height="72" fill="#EDC8C1" stroke="#AB645A" stroke-width="2"/><text x="640" y="470" font-size="16" font-weight="700" fill="#1B1F24" text-anchor="middle">TLV75530</text>
+<text x="640" y="488" font-size="12" fill="#1B1F24" text-anchor="middle">3.0 V regulator</text>
+<rect x="40" y="560" width="16" height="16" fill="#B9C9DE" stroke="#56708F" stroke-width="1.5"/>
+<text x="64" y="572.5" font-size="12" fill="#1B1F24">Controller</text>
+<rect x="140.4" y="560" width="16" height="16" fill="#C5DCC6" stroke="#5F8A66" stroke-width="1.5"/>
+<text x="164.4" y="572.5" font-size="12" fill="#1B1F24">Sensor</text>
+<rect x="224.5" y="560" width="16" height="16" fill="#D3D7DC" stroke="#6E7884" stroke-width="1.5"/>
+<text x="248.5" y="572.5" font-size="12" fill="#1B1F24">Bus transceiver</text>
+<rect x="359.1" y="560" width="16" height="16" fill="#C6DDF2" stroke="#5B87AE" stroke-width="1.5"/>
+<text x="383.1" y="572.5" font-size="12" fill="#1B1F24">Display / UI</text>
+<rect x="472.2" y="560" width="16" height="16" fill="#E8C9D8" stroke="#9C6480" stroke-width="1.5"/>
+<text x="496.2" y="572.5" font-size="12" fill="#1B1F24">Memory</text>
+<rect x="562.9" y="560" width="16" height="16" fill="#EDC8C1" stroke="#AB645A" stroke-width="1.5"/>
+<text x="586.9" y="572.5" font-size="12" fill="#1B1F24">Power</text>
+<rect x="644.3" y="560" width="16" height="16" fill="#FFFFFF" stroke="#7B838D" stroke-width="1.5"/>
+<text x="668.3" y="572.5" font-size="12" fill="#1B1F24">Off-board</text>
+<path d="M40 592h32" stroke="#3A414A" stroke-width="2"/>
+<text x="80" y="596.5" font-size="12" fill="#1B1F24">Digital</text>
+<path d="M138.6 592h32" stroke="#A5574D" stroke-width="3.5"/>
+<text x="178.6" y="596.5" font-size="12" fill="#1B1F24">Power</text>
+<path d="M236.1 592h32" stroke="#735F9C" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="276.1" y="596.5" font-size="12" fill="#1B1F24">RF</text>
+</g>
+</svg>

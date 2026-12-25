@@ -1,0 +1,19 @@
+{
+  "title": "First pod power",
+  "blocks": [
+    {"id": "usb", "name": "USB-C", "desc": "5 V input", "kind": "external", "at": [0, 0], "span": [1, 2]},
+    {"id": "chg", "name": "Charger", "desc": "50 mA", "kind": "power", "at": [1, 0]},
+    {"id": "reg", "name": "Regulator", "desc": "3.3 V supply", "kind": "power", "at": [1, 1]},
+    {"id": "sw", "name": "Slide switch", "desc": "Cuts off the cell", "kind": "power", "at": [2, 0], "span": [1, 2]},
+    {"id": "cell", "name": "Li-Po cell", "desc": "150 mAh, protected", "kind": "external", "at": [3, 0], "span": [1, 2]},
+    {"id": "imu", "name": "LSM6DSO32", "desc": "Motion sensor board", "kind": "sensor", "at": [0, 2]},
+    {"id": "mcu", "name": "nRF52840", "desc": "Processor and Bluetooth", "kind": "controller", "at": [1, 2]}
+  ],
+  "links": [
+    {"from": "usb", "to": ["chg", "reg"], "label": "5V", "type": "power"},
+    {"from": "sw", "to": ["chg", "reg"], "label": "VBAT", "type": "power", "dir": "none"},
+    {"from": "cell", "to": "sw", "label": "VBAT", "type": "power", "dir": "both"},
+    {"from": "reg", "to": ["imu", "mcu"], "label": "3V3", "type": "power"},
+    {"from": "sw", "to": "mcu", "label": "ADC", "type": "analog"}
+  ]
+}

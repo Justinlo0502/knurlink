@@ -55,23 +55,6 @@ d.link([a1.b(), a2.t()], 'bus'); d.link([a2.b(), a3.t()], 'bus')
 d.link([a3.b(.7), (996.8, 470), (74, 470), lif.b(50 / 140)], 'world', 'sees speed, reps in reserve and RPE', at=(560, 486))
 d.link([lif.b(.72), (124.8, 426), (909, 426), a3.b(83 / 244)], 'world', 'enters the load and their own call', at=(560, 410))
 
-# 2 ---------------------------------------------------------------- first pod hardware
-d = new('02_first_pod', 1120, 520, 'First pod: a XIAO nRF52840 board and an Adafruit 4692 sensor board joined by an I2C bus and one interrupt wire')
-d.group(24, 24, 246, 260, 'Adafruit 4692 board'); d.group(440, 24, 656, 350, 'Seeed XIAO nRF52840 board')
-s1 = d.block(50, 74, 194, 170, 'Motion sensor', 'LSM6DSO32\n32 g, 2000 deg/s\n833 samples/s', 'sensor', clock=.12)
-u = d.block(480, 74, 210, 170, 'Processor', 'nRF52840\nARM Cortex-M4F\n64 MHz', 'compute', clock=.12)
-f = d.block(860, 74, 190, 62, 'Flash memory', 'P25Q16H, 2 MB', 'memory'); ra = d.block(860, 176, 190, 62, 'Bluetooth radio', 'inside the nRF52840', 'radio')
-usb = d.block(860, 288, 190, 62, 'USB-C socket', 'charge and program', 'io'); led = d.block(480, 306, 100, 46, 'LEDs', '', 'io', tsize=15)
-btn = d.block(50, 420, 194, 66, 'Push button', 'start and stop', 'io'); ph = d.block(860, 422, 190, 62, 'Phone app', '', 'app')
-d.link([s1.r(.25), u.l(.25)], 'bus', 'I²C: SDA, SCL', at=(355, 92), n=2, start=True, slash=(355, 116.5))
-d.link([s1.r(.6), u.l(.6)], 'wire', 'INT1: data is ready', at=(355, 160))
-d.link([(690, 105), f.l()], 'bus', 'quad SPI', at=(775, 82), n=6, start=True, slash=(775, 105))
-d.link([(690, 207), ra.l()], 'bus', 'on-chip bus', at=(775, 188), start=True)
-d.link([(650, 244), (650, 319), usb.l()], 'bus', 'USB: D+, D−', at=(760, 296), n=2, start=True, slash=(760, 319))
-d.link([(530, 244), led.t()], 'bus', '', n=3, slash=(530, 268))
-d.link([btn.r(), (400, 453), (400, 218), (480, 218)], 'wire', 'low when pressed', at=(322, 438))
-d.link([ra.r(), (1078, 207), (1078, 453), ph.r()], 'radio', 'Bluetooth LE', at=(1066, 398), start=True, anchor='end')
-
 # 3 ---------------------------------------------------------------- every wire in each bus
 d = new('03_inside_the_buses', 1120, 640, 'I2C uses two shared wires, SPI uses four wires, quad SPI uses six wires')
 
@@ -119,25 +102,6 @@ for a, b, t, u_ in ((0, 7, 'Address 1101010 = 0x6A', 'calls the motion sensor'),
     if u_: d.text((xa + xb) / 2, 332, u_, 14, color='#3a424e', anchor='middle')
 d.text(x0 + 8 * dx + 42, 332, 'sensor says “here”', 14, color='#3a424e', anchor='middle')
 d.text((x0 + 4.5 * dx), 36, 'The sensor reads SDA while SCL is high (shaded)', 15, color='#3a424e', anchor='middle')
-
-# 5 ---------------------------------------------------------------- power, first pod
-d = new('05_first_pod_power', 1120, 460, 'First pod power: USB charges the cell through the board, the switch isolates the cell, and a 3.3 V rail feeds the parts')
-d.group(300, 20, 550, 420, 'Seeed XIAO nRF52840 board')
-us = d.block(24, 100, 170, 76, 'USB-C', '5 V from a charger', 'io'); ce = d.block(24, 270, 156, 90, 'Battery cell', '3.0 to 4.2 V,\nprotected', 'power')
-ch = d.block(340, 100, 170, 76, 'Charger', '50 mA', 'power'); rg = d.block(620, 100, 190, 76, '3.3 V regulator', '', 'power')
-sw = d.block(222, 285, 50, 60, 'S1', '', 'io', tsize=15)
-dv = d.block(420, 380, 170, 46, 'Voltage divider', '', 'io', tsize=15); pr = d.block(650, 256, 160, 170, 'Processor', 'nRF52840', 'compute')
-se = d.block(930, 100, 166, 76, 'Sensor board', '', 'sensor')
-d.link([us.r(), ch.l()], 'power', '5 V', at=(268, 120)); d.dot(236, 138, 'power')
-d.link([(236, 138), (236, 74), (715, 74), rg.t()], 'power', 'USB also runs the pod', at=(690, 56))
-d.link([ce.r(), sw.l()], 'power', start=True); d.text(247, 362, 'slide switch', 14, color='#3a424e', anchor='middle')
-d.link([ch.b(80 / 170), (420, 307)], 'power', 'charging', at=(408, 220), anchor='end')
-d.link([sw.r(), (565, 315), (565, 138), rg.l()], 'power', 'cell voltage', at=(352, 298), start=True); d.dot(420, 315, 'power')
-d.dot(505, 315, 'power'); d.link([(505, 315), (505, 380)], 'power')
-d.link([rg.r(), se.l()], 'power', '3.3 V', at=(882, 120)); d.link([rg.b(105 / 190), pr.t(75 / 160)], 'power', '3.3 V', at=(738, 216), anchor='start')
-d.link([(590, 392), (650, 392)], 'wire', 'P0.31', at=(618, 376)); d.link([(650, 414), (590, 414)], 'control', 'P0.14', at=(618, 431))
-d.text(876, 268, 'P0.14 must stay low,', 15, True, '#1550e0'); d.text(876, 289, 'from the first line of code.', 15, True, '#1550e0')
-for i, q in enumerate(('If it floats or goes high,', 'the divider can push P0.31', 'to its 3.6 V limit and', 'damage the processor.')): d.text(876, 318 + i * 19, q, 14, color='#3a424e')
 
 # 6 ---------------------------------------------------------------- sample path
 d = new('06_sample_path', 1120, 480, 'Samples enter at 833 per second, are checked for clipping, averaged to 208 per second, then stored, sent and used for live speed')
@@ -246,35 +210,6 @@ d.link([mx.r(), sc.l()], 'bus', 'speed or no number', at=(854, 106)); d.dot(850,
 d.text(838, 230, 'only reps', 14, anchor='end'); d.text(838, 248, 'that pass', 14, anchor='end')
 d.link([db.b(), (124, 556), (820, 556), ef.b(120 / 170)], 'bus', 'reps usually made at this load', at=(470, 538)); d.link([own.r(), (740, 478), (740, 410)], 'bus', 'reps left, by feel', at=(610, 460))
 d.link([ef.r(), s2.l()], 'bus')
-
-# 11 --------------------------------------------------------------- custom board
-d = new('11_custom_board', 1120, 600, 'Custom board: BMI270 sensor on SPI, flash on its own quad SPI bus, nRF52840 module in the middle, USB-C charger and 3.0 V supply below')
-d.group(20, 20, 1080, 480, 'Custom board', '20 × 33 mm, 4 layers')
-s1 = d.block(50, 70, 200, 130, 'Motion sensor', 'Bosch BMI270\n16 g, 2000 deg/s', 'sensor', clock=.12); u = d.block(440, 70, 240, 250, 'Processor module', 'Raytac MDBT50Q-1MV2\nnRF52840, Bluetooth,\nantenna on board', 'compute', clock=.12)
-f = d.block(870, 70, 200, 90, 'Flash memory', 'W25Q128, 16 MB', 'memory'); y1 = d.block(870, 190, 200, 52, 'Crystal', '32.768 kHz', 'io', tsize=15)
-bt = d.block(870, 268, 200, 52, 'Button and LED', '', 'io', tsize=15)
-usb = d.block(50, 396, 150, 74, 'USB-C', 'socket', 'io'); chg = d.block(440, 396, 150, 74, 'Charger', 'BQ24074', 'power'); ldo = d.block(690, 396, 160, 74, '3.0 V regulator', 'TLV75530', 'power')
-ce = d.block(440, 528, 150, 56, 'Battery cell', '', 'power'); rail = d.block(930, 396, 140, 74, '3.0 V rail', 'feeds every chip', 'power', tsize=16)
-d.link([s1.r(.3), (440, 109)], 'bus', 'SPI', at=(345, 88), n=4, start=True, slash=(345, 109)); d.link([s1.r(.75), (440, 167.5)], 'bus', 'INT1, INT2', at=(345, 148), n=2, slash=(345, 167.5))
-d.link([(680, 115), f.l()], 'bus', 'quad SPI', at=(775, 94), n=6, start=True, slash=(775, 115)); d.link([y1.l(), (680, 216)], 'bus', 'slow clock', at=(775, 196), n=2, slash=(775, 216)); d.link([bt.l(), (680, 294)], 'bus', 'press, light', at=(775, 274), n=2, slash=(775, 294), start=True)
-d.link([usb.t(), (125, 296), (440, 296)], 'bus', 'USB data: D+, D−', at=(290, 276), n=2, start=True, slash=(290, 296))
-pg = d.block(50, 214, 150, 46, 'Program pads', '', 'io', tsize=15); d.link([pg.r(), (440, 237)], 'bus', 'SWD', at=(345, 217), n=2, start=True, slash=(345, 237))
-d.link([usb.r(), chg.l()], 'power', '5 V', at=(320, 416)); d.link([chg.r(), ldo.l()], 'power', 'VSYS', at=(640, 416)); d.link([ldo.r(), rail.l()], 'power', '3.0 V', at=(888, 416))
-d.link([chg.b(), ce.t()], 'power', 'charge and supply', at=(530, 512), start=True, anchor='start')
-d.link([(490, 396), (490, 320)], 'bus', 'charging? USB in?', at=(472, 372), anchor='end', n=2, slash=(490, 362)); d.link([(550, 320), (550, 396)], 'control', 'stop charging if hot', at=(561, 358), anchor='start')
-
-# 12 --------------------------------------------------------------- custom power
-d = new('12_custom_board_power', 1120, 500, 'Custom board power: a power-path charger, reversed-battery protection, one 3.0 V rail, and firmware control of charging')
-us = d.block(24, 70, 150, 84, 'USB-C', '5 V', 'io'); ch = d.block(310, 70, 200, 84, 'Charger and\npower path', 'BQ24074, 109 mA', 'power'); rg = d.block(640, 70, 170, 84, '3.0 V regulator', 'TLV75530', 'power')
-ld = d.block(910, 70, 186, 84, 'All chips', 'processor, sensor,\nmemory', 'compute')
-q1 = d.block(320, 240, 180, 76, 'Reverse guard', 'Q1, AO3401A', 'power'); ce = d.block(320, 396, 180, 80, 'Battery cell', '3.0 to 4.2 V,\nprotected', 'power')
-th = d.block(24, 396, 180, 80, 'Temperature', '10k sensor under\nthe cell', 'sensor'); dv = d.block(600, 240, 170, 76, 'Voltage divider', 'halves the voltage', 'io'); pr = d.block(910, 240, 186, 236, 'Processor', 'checks the cell and\ncan stop charging', 'compute')
-d.link([us.r(), ch.l()], 'power', '5 V (VBUS)', at=(242, 95)); d.link([ch.r(), rg.l()], 'power', 'VSYS', at=(575, 95)); d.link([rg.r(), ld.l()], 'power', '3.0 V', at=(860, 95))
-d.link([q1.t(), ch.b()], 'power', 'VBAT', at=(422, 176), start=True, anchor='start'); d.dot(410, 197, 'power'); d.link([(410, 197), (685, 197), dv.t()], 'power')
-d.link([ce.t(), q1.b()], 'power', 'cell +', at=(422, 356), start=True, anchor='start')
-d.link([dv.r(), (910, 278)], 'wire', 'cell voltage', at=(838, 262)); d.link([th.r(.5), (262, 436), (262, 340), (910, 340)], 'wire', 'cell temperature', at=(700, 356)); 
-d.dot(262, 340); d.link([(262, 340), (262, 135), (310, 135)], 'wire', 'too hot: charger stops', at=(252, 250), anchor='end')
-d.link([(910, 440), (560, 440), (560, 135), (510, 135)], 'control', 'stop above 45 °C (CHG_nEN)', at=(730, 424))
 
 bad = 0
 os.makedirs(OUT, exist_ok=True)
