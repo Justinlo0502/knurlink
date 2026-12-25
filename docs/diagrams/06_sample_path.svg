@@ -31,7 +31,7 @@
 <path d="M269.0 70L278.0 83L287.0 70" fill="none" stroke="#6a3cc4" stroke-width="2"/>
 <rect x="496" y="70" width="160" height="90" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
 <text x="576" y="112.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Clip check</text>
-<text x="576" y="130.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">at the 32 g limit?</text>
+<text x="576" y="130.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">close to 32 g?</text>
 <rect x="742" y="70" width="150" height="90" rx="7" fill="#d3e2ff" stroke="#1d4fb8" stroke-width="2.4"/>
 <text x="817" y="116.1" font-size="17" font-weight="700" fill="#14181f" text-anchor="middle">Average</text>
 <text x="817" y="134.8" font-size="14" font-weight="500" fill="#3a424e" text-anchor="middle">every 4 samples</text>
