@@ -1,0 +1,28 @@
+{
+  "title": "First pod",
+  "blocks": [
+    {"id": "imu", "name": "LSM6DSO32", "desc": "Motion sensor board", "kind": "sensor", "at": [1, 0]},
+    {"id": "btn", "name": "Push button", "desc": "Start and stop", "kind": "display", "at": [1, 1]},
+    {"id": "usb", "name": "USB host", "desc": "Computer or charger", "kind": "external", "at": [1, 2]},
+    {"id": "mcu", "name": "nRF52840", "desc": "Processor and Bluetooth", "kind": "controller", "at": [2, 0], "span": [1, 3]},
+    {"id": "flash", "name": "P25Q16H", "desc": "2 MB flash", "kind": "memory", "at": [3, 0]},
+    {"id": "led", "name": "LEDs", "desc": "Status light", "kind": "display", "at": [3, 1]},
+    {"id": "phone", "name": "Phone", "desc": "Runs the app", "kind": "external", "at": [4, 2]},
+    {"id": "cell", "name": "Li-Po cell", "desc": "150 mAh, protected", "kind": "external", "at": [0, 3]},
+    {"id": "sw", "name": "Slide switch", "desc": "Cuts off the cell", "kind": "power", "at": [1, 3]},
+    {"id": "reg", "name": "Regulator", "desc": "3.3 V supply", "kind": "power", "at": [2, 3]}
+  ],
+  "links": [
+    {"from": "mcu", "to": "imu", "label": "I2C", "dir": "both"},
+    {"from": "imu", "to": "mcu", "label": "INT1"},
+    {"from": "btn", "to": "mcu", "label": "GPIO"},
+    {"from": "usb", "to": "mcu", "label": "USB", "dir": "both"},
+    {"from": "mcu", "to": "flash", "label": "QSPI", "dir": "both"},
+    {"from": "mcu", "to": "led", "label": "GPIO"},
+    {"from": "mcu", "to": "phone", "label": "Bluetooth LE", "type": "rf", "dir": "both"},
+    {"from": "cell", "to": "sw", "label": "VBAT", "type": "power"},
+    {"from": "sw", "to": "reg", "label": "VBAT", "type": "power"},
+    {"from": "reg", "to": "mcu", "label": "3V3", "type": "power"}
+  ],
+  "groups": [{"name": "Seeed XIAO nRF52840 board", "contains": ["mcu", "flash", "led", "reg"]}]
+}

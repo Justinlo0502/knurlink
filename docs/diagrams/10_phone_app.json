@@ -1,0 +1,26 @@
+{
+  "title": "Inside the phone app",
+  "blocks": [
+    {"id": "b", "name": "Bluetooth", "desc": "Motion from the pod", "kind": "radio", "at": [0, 0]},
+    {"id": "c", "name": "Collect the rep", "desc": "Asks again for gaps", "kind": "controller", "at": [1, 0]},
+    {"id": "s", "name": "Clean up speed", "desc": "Uses both rests", "kind": "controller", "at": [2, 0]},
+    {"id": "q", "name": "Quality check", "desc": "Clipped? No rest?", "kind": "power", "at": [3, 0]},
+    {"id": "v", "name": "Speed", "desc": "Shown for this rep", "kind": "display", "at": [4, 0]},
+    {"id": "n", "name": "No number", "desc": "Counted, not trusted", "kind": "display", "at": [3, 1]},
+    {"id": "e", "name": "Estimate effort", "desc": "As a range", "kind": "controller", "at": [4, 1]},
+    {"id": "o", "name": "Effort", "desc": "Reps in reserve, RPE, 1RM", "kind": "display", "at": [5, 1]},
+    {"id": "h", "name": "Lifter history", "desc": "Past reps and speeds", "kind": "memory", "at": [3, 2]},
+    {"id": "l", "name": "Lifter's own call", "desc": "Asked first", "kind": "external", "at": [4, 2]}
+  ],
+  "links": [
+    {"from": "b", "to": "c", "label": "208 per s"},
+    {"from": "c", "to": "s", "label": "One rep"},
+    {"from": "s", "to": "q", "label": "Speed"},
+    {"from": "q", "to": "v", "label": "Pass"},
+    {"from": "q", "to": "n", "label": "Fail"},
+    {"from": "v", "to": "e", "label": "Speed"},
+    {"from": "h", "to": "e", "label": "Usual reps"},
+    {"from": "l", "to": "e", "label": "Reps left"},
+    {"from": "e", "to": "o", "label": "Range"}
+  ]
+}

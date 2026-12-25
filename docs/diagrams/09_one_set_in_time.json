@@ -1,0 +1,27 @@
+{
+  "title": "One set, from start to finish",
+  "blocks": [
+    {"id": "a", "name": "Armed", "desc": "Bar still, gyro zeroed", "kind": "sensor", "at": [0, 0]},
+    {"id": "r1", "name": "Rep 1", "desc": "Down and up", "kind": "controller", "at": [1, 0]},
+    {"id": "r2", "name": "Rep 2", "desc": "Down and up", "kind": "controller", "at": [2, 0]},
+    {"id": "r3", "name": "Rep 3", "desc": "Down and up", "kind": "controller", "at": [3, 0]},
+    {"id": "e", "name": "Set ends", "desc": "Pod is armed again", "kind": "sensor", "at": [4, 0]},
+    {"id": "p1", "name": "Rep 1 result", "desc": "On the phone", "kind": "display", "at": [1, 1]},
+    {"id": "p2", "name": "Rep 2 result", "desc": "On the phone", "kind": "display", "at": [2, 1]},
+    {"id": "p3", "name": "Rep 3 result", "desc": "On the phone", "kind": "display", "at": [3, 1]},
+    {"id": "u", "name": "Stored set", "desc": "Sent to the phone", "kind": "display", "at": [4, 1]}
+  ],
+  "links": [
+    {"from": "a", "to": "r1", "label": "Bar moves"},
+    {"from": "r1", "to": "r2", "label": "Short rest"},
+    {"from": "r2", "to": "r3", "label": "Short rest"},
+    {"from": "r3", "to": "e", "label": "Still for 8 s"},
+    {"from": "r1", "to": "p1", "label": "At rest", "type": "rf"},
+    {"from": "r2", "to": "p2", "label": "At rest", "type": "rf"},
+    {"from": "r3", "to": "p3", "label": "At rest", "type": "rf"},
+    {"from": "e", "to": "u", "label": "Upload", "type": "rf"}
+  ],
+  "groups": [
+    {"name": "In set: every sample is stored", "contains": ["r1", "r2", "r3"]}
+  ]
+}

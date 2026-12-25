@@ -1,0 +1,29 @@
+{
+  "title": "The whole system",
+  "blocks": [
+    {"id": "l", "name": "Lifter", "desc": "Lifts, and rates the set", "kind": "external", "at": [0, 0], "span": [1, 3]},
+    {"id": "b", "name": "Barbell", "desc": "Loaded with plates", "kind": "external", "at": [1, 0]},
+    {"id": "s", "name": "Motion sensor", "desc": "Feels the bar move", "kind": "sensor", "at": [2, 0]},
+    {"id": "m", "name": "Processor", "desc": "Has the radio inside", "kind": "controller", "at": [3, 0]},
+    {"id": "p", "name": "Battery", "desc": "150 mAh", "kind": "power", "at": [2, 1]},
+    {"id": "f", "name": "Memory", "desc": "Keeps the set", "kind": "memory", "at": [3, 1]},
+    {"id": "c", "name": "Rep clean-up", "desc": "Final speed", "kind": "display", "at": [4, 0]},
+    {"id": "e", "name": "Effort estimate", "desc": "Reps in reserve, RPE", "kind": "display", "at": [4, 1]},
+    {"id": "d", "name": "Screen", "desc": "One result per rep", "kind": "display", "at": [4, 2]}
+  ],
+  "links": [
+    {"from": "l", "to": "b", "label": "Lifts", "type": "analog"},
+    {"from": "b", "to": "s", "label": "Moves", "type": "analog"},
+    {"from": "s", "to": "m", "label": "I2C or SPI", "dir": "both"},
+    {"from": "m", "to": "f", "label": "QSPI", "dir": "both"},
+    {"from": "p", "to": "m", "label": "Power", "type": "power"},
+    {"from": "m", "to": "c", "label": "Bluetooth", "type": "rf"},
+    {"from": "c", "to": "e", "label": "Speed"},
+    {"from": "e", "to": "d", "label": "Range"},
+    {"from": "d", "to": "l", "label": "Shows results, takes load and own call", "dir": "both", "type": "analog"}
+  ],
+  "groups": [
+    {"name": "Pod on the bar", "contains": ["s", "m", "p", "f"]},
+    {"name": "Phone app", "contains": ["c", "e", "d"]}
+  ]
+}

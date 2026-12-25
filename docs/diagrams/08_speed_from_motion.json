@@ -1,0 +1,29 @@
+{
+  "title": "From motion to bar speed",
+  "blocks": [
+    {"id": "r", "name": "Rest and hit detector", "desc": "Is the bar quiet, really stopped, or just knocked?", "kind": "power", "at": [0, 0], "span": [5, 1]},
+    {"id": "s", "name": "Motion sensor", "desc": "Gyro, accelerometer", "kind": "sensor", "at": [0, 1], "span": [1, 2]},
+    {"id": "t", "name": "Track tilt", "desc": "Adds up the turns", "kind": "controller", "at": [1, 1]},
+    {"id": "g", "name": "Remove gravity", "desc": "Uses true up", "kind": "controller", "at": [1, 2]},
+    {"id": "v", "name": "Add up speed", "desc": "From acceleration", "kind": "controller", "at": [2, 2]},
+    {"id": "m", "name": "Move to bar centre", "desc": "Pod sits to one side", "kind": "controller", "at": [3, 2]},
+    {"id": "h", "name": "Add up height", "desc": "From speed", "kind": "controller", "at": [3, 3]},
+    {"id": "u", "name": "Undo drift", "desc": "Over the whole rep", "kind": "controller", "at": [4, 2]},
+    {"id": "p", "name": "Rep detector", "desc": "Speed and range", "kind": "display", "at": [5, 2]}
+  ],
+  "links": [
+    {"from": "s", "to": "r", "label": "Raw motion"},
+    {"from": "s", "to": "t", "label": "Turn rate"},
+    {"from": "s", "to": "g", "label": "Acceleration"},
+    {"from": "t", "to": "g", "label": "Tilt"},
+    {"from": "g", "to": "v", "label": "Motion only"},
+    {"from": "v", "to": ["m", "h"], "label": "Speed"},
+    {"from": "m", "to": "u", "label": "Speed"},
+    {"from": "h", "to": "u", "label": "Height"},
+    {"from": "u", "to": "p", "label": "Corrected"},
+    {"from": "v", "to": "r", "label": "Speed"},
+    {"from": "r", "to": "t", "label": "Level it", "type": "analog"},
+    {"from": "r", "to": "v", "label": "Set to 0", "type": "analog"},
+    {"from": "r", "to": "u", "label": "Correct the rep", "type": "analog"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Custom board power",
+  "blocks": [
+    {"id": "ntc", "name": "NCP18XH103", "desc": "Cell temperature", "kind": "sensor", "at": [0, 1]},
+    {"id": "mcu", "name": "MDBT50Q-1MV2", "desc": "nRF52840 module", "kind": "controller", "at": [1, 0], "span": [2, 1]},
+    {"id": "usb", "name": "USB4105", "desc": "USB-C socket", "kind": "transceiver", "at": [0, 2]},
+    {"id": "chg", "name": "BQ24074", "desc": "Charger", "kind": "power", "at": [1, 1]},
+    {"id": "ldo", "name": "TLV75530", "desc": "3.0 V regulator", "kind": "power", "at": [2, 1]},
+    {"id": "imu", "name": "BMI270", "desc": "Motion sensor", "kind": "sensor", "at": [3, 1]},
+    {"id": "flash", "name": "W25Q128", "desc": "16 MB flash", "kind": "memory", "at": [3, 2]},
+    {"id": "q1", "name": "AO3401A", "desc": "Blocks a reversed cell", "kind": "power", "at": [1, 2]},
+    {"id": "cell", "name": "Li-Po cell", "desc": "150 mAh, protected", "kind": "external", "at": [1, 3]}
+  ],
+  "links": [
+    {"from": "usb", "to": "chg", "label": "5V", "type": "power"},
+    {"from": "chg", "to": "ldo", "label": "VSYS", "type": "power"},
+    {"from": "ldo", "to": "mcu", "label": "3V0", "type": "power"},
+    {"from": "ldo", "to": ["imu", "flash"], "label": "3V0", "type": "power"},
+    {"from": "q1", "to": "chg", "label": "VBAT", "type": "power", "dir": "both"},
+    {"from": "cell", "to": "q1", "label": "Cell +", "type": "power", "dir": "both"},
+    {"from": "ntc", "to": "mcu", "label": "ADC", "type": "analog"},
+    {"from": "ntc", "to": "chg", "label": "TS", "type": "analog"},
+    {"from": "chg", "to": "mcu", "label": "GPIO", "dir": "both"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "How to read the diagrams",
+  "blocks": [
+    {"id": "p", "name": "Temperature probe", "desc": "Colour shows the kind of part", "kind": "sensor", "at": [0, 0]},
+    {"id": "c", "name": "Battery cell", "desc": "White means off the board", "kind": "external", "at": [0, 1]},
+    {"id": "g", "name": "Regulator", "desc": "Red parts handle power", "kind": "power", "at": [1, 1]},
+    {"id": "m", "name": "Processor", "desc": "Each block is one part", "kind": "controller", "at": [1, 0]},
+    {"id": "s", "name": "Motion sensor", "desc": "Shares the bus", "kind": "sensor", "at": [2, 0]},
+    {"id": "d", "name": "Display", "desc": "Shares the bus", "kind": "display", "at": [2, 1]},
+    {"id": "f", "name": "Phone", "desc": "No wire at all", "kind": "external", "at": [2, 2]}
+  ],
+  "links": [
+    {"from": "p", "to": "m", "label": "Changing voltage", "type": "analog"},
+    {"from": "m", "to": ["s", "d"], "label": "One bus, dot = joined", "dir": "both"},
+    {"from": "c", "to": "g", "label": "Power in", "type": "power"},
+    {"from": "g", "to": "m", "label": "3V3", "type": "power"},
+    {"from": "m", "to": "f", "label": "Bluetooth", "dir": "both", "type": "rf"}
+  ]
+}
