@@ -14,7 +14,11 @@ This is the Velcro strap pod. It sits on the bar's shaft, just inside the plates
 
 ![Exploded view: lid, circuit board with processor, motion sensor and USB-C socket, battery cell, case and rubber pads](images/exploded.jpg)
 
-The electronics are plain blocks at about the size and position of the real parts.
+![The circuit board close up: USB-C socket, charger, motion sensor, regulator, memory, button, processor module and antenna](images/board.jpg)
+
+The parts are placed where the draft circuit board puts them. That draft still has 9 connections unrouted.
+
+The part models come from the [KiCad libraries](https://gitlab.com/kicad/libraries/kicad-packages3D) (CC BY-SA 4.0). The charger is shown with a near-identical package, and the battery is drawn by hand. The files below use plain blocks for the electronics, to check that everything fits.
 
 | Size | |
 |---|---|

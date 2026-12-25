@@ -33,6 +33,10 @@ Inside are one circuit board and one battery cell, in a printed case.
 
 ![Exploded view: lid, circuit board with processor, motion sensor and USB-C socket, battery cell, case and rubber pads](docs/3d-model/images/exploded.jpg)
 
+The circuit board, close up:
+
+![The circuit board close up: USB-C socket, charger, motion sensor, regulator, memory, button, processor module and antenna](docs/3d-model/images/board.jpg)
+
 The model fits the custom board described below. The first pod needs a taller case, which is not drawn yet. Sizes, STEP and STL files are in [docs/3d-model](docs/3d-model/README.md).
 
 ## Hardware
