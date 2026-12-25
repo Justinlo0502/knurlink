@@ -1,6 +1,6 @@
 # Knurlink block diagrams
 
-Every diagram uses the same lines, colours and symbols. They show the current design from 24 December 2026. Nothing has been built or measured yet.
+Every diagram uses the same lines, colours and symbols. They show the current design from 25 December 2026. Nothing has been built or measured yet.
 
 **Basics**
 
@@ -91,11 +91,15 @@ Plugging in USB leads to Charging from every state. One arrow is drawn to keep i
 
 ## From motion to bar speed
 
-![Gyro and accelerometer become bar speed and height by two integrations, corrected at every rest](diagrams/08_speed_from_motion.svg)
+![Gyro and accelerometer become bar speed and height by two integrations. A rest detector and a hit detector correct them](diagrams/08_speed_from_motion.svg)
 
-Adding up acceleration over time gives speed, and adding up speed gives height. Small errors add up too, so the rest detector resets the speed to zero whenever the bar is truly at rest.
+Adding up acceleration over time gives speed, and adding up speed gives height. Small errors add up too. At each rest the speed must be zero, so whatever is left over is error. The filter resets it and spreads the correction back over the rep before measuring it.
 
-It checks height as well as stillness, because a bar stuck halfway up also looks still. **This block has a known fault:** it can still mistake a slow, steady grind for a rest. Fixing that comes before the first build. This is a simplified view: the real filter corrects tilt, speed, height and sensor offsets together.
+**When is the bar at rest?** Part way up, a quiet bar counts as resting only if its speed is under 0.02 m/s for 0.15 s, or if it stays quiet for 5 s. That stops a slow grind from being mistaken for a rest. After a hit, such as a deadlift touching the floor, the tilt is levelled at the next quiet moment.
+
+Tilt, speed and height update 208 times a second. The rest check and corrections run 52 times a second. This is a simplified view: the real filter corrects everything together.
+
+**Known limit:** in simulation, about 1 in 19 of the reps it shows is still off by more than 0.02 m/s with no warning.
 
 ## One set, from start to finish
 
