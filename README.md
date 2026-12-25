@@ -49,7 +49,7 @@ There are two versions. The first pod is made of ready-made boards, to test the 
 | Battery | 150 mAh, protected | 150 mAh, protected |
 | State | Parts chosen, not ordered | Draft, 9 connections unrouted |
 
-### How to read them
+### How to read the diagrams
 
 Each block is one part or step, and its colour shows what kind. Each line is a real link, named by its label. This one is a made-up example.
 
