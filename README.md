@@ -85,26 +85,6 @@ It adds two protections that the first pod lacks. Q1 blocks a battery connected 
 
 ![Custom board power: USB and the protected cell feed the charger, which feeds one 3.0 V regulator for every chip](docs/diagrams/12_custom_board_power.svg)
 
-### Inside each bus, wire by wire
-
-A bus is a group of wires that act as one connection. Here each line is one wire.
-
-![I2C uses two wires, SPI uses four wires and quad SPI uses six wires](docs/diagrams/03_inside_the_buses.svg)
-
-### What an I²C message looks like
-
-The message is a row of bits on the data wire, one per clock tick. The processor first sends a 7-bit address, then one bit that says “write”. The sensor pulls the data line low to say it heard.
-
-![An I2C message in order: start, seven address bits, a write bit, then an acknowledge from the sensor](docs/diagrams/04_i2c_on_the_wires.svg)
-
-## Software
-
-### The path of a sample
-
-The first pod reads 833 samples a second and averages them to 208. They go to memory, to the phone and to the live speed filter at the same time.
-
-![Samples enter at 833 per second, are checked for clipping, averaged to 208 per second, then stored, sent and used for live speed](docs/diagrams/06_sample_path.svg)
-
 ### What the pod is doing
 
 The pod is always in one of five states. It uploads sets only when no set is running.
