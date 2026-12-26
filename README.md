@@ -51,7 +51,7 @@ There are two versions. The first pod is made of ready-made boards, to test the 
 | Sensor bus | I²C, 2 wires | SPI, 4 wires |
 | Memory | 2 MB | 16 MB |
 | Battery | 150 mAh, protected | 150 mAh, protected |
-| State | Parts chosen, not ordered | Draft, 9 connections unrouted |
+| State | Parts chosen, not ordered | [Rev D](hardware/strap-board/README.md) laid out, not ordered |
 
 ### How to read the diagrams
 
@@ -119,7 +119,7 @@ Effort uses three inputs: speed, the lifter's history, and the lifter's own call
 |---|---|
 | Speed filter | Tested in simulation only, with a known fault rate |
 | First pod | Parts chosen, not ordered |
-| Custom board | Draft, 9 connections unrouted |
+| Custom board | [Rev D](hardware/strap-board/README.md) laid out on 2 layers and passes KiCad's checks, not built |
 | Case and strap | 3D model, not printed |
 | Phone app | Designed |
 
@@ -132,4 +132,5 @@ Effort uses three inputs: speed, the lifter's history, and the lifter's own call
 
 - [docs/block-diagrams.md](docs/block-diagrams.md): every diagram with the full explanation.
 - [docs/diagrams](docs/diagrams): each diagram as `.svg`, `.png` and an editable `.drawio` file.
+- [hardware/strap-board](hardware/strap-board/README.md): the custom board, with KiCad project, schematic, Gerbers and parts list.
 - [docs/3d-model](docs/3d-model/README.md): the pod's 3D model, with STEP and STL files.

@@ -1,0 +1,26 @@
+** Drc report for knurlink_strap.kicad_pcb **
+** Created on 2026-12-25T22:10:13 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 2 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(91.0000 mm, 83.5000 mm): Segment on Edge.Cuts
+    @(94.6500 mm, 83.4000 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(91.0000 mm, 83.5000 mm): Segment on Edge.Cuts
+    @(105.3500 mm, 83.4000 mm): Segment of U1 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
