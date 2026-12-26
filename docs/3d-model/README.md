@@ -16,7 +16,7 @@ This is the Velcro strap pod. It sits on the bar's shaft, just inside the plates
 
 ![The circuit board close up: USB-C socket, charger, motion sensor, regulator, memory, button, processor module and antenna](images/board.jpg)
 
-The parts are placed where the draft circuit board puts them. That draft still has 9 connections unrouted.
+The parts are placed where an earlier draft of the circuit board put them. The current board is in [hardware/strap-board](../../hardware/strap-board/README.md), and the case still needs changes to fit it.
 
 The part models come from the [KiCad libraries](https://gitlab.com/kicad/libraries/kicad-packages3D) (CC BY-SA 4.0). The charger is shown with a near-identical package, and the battery is drawn by hand. The files below use plain blocks for the electronics, to check that everything fits.
 

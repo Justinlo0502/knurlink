@@ -123,7 +123,7 @@ Effort uses three inputs: speed, the lifter's history, and the lifter's own call
 
 ![Custom board: BMI270 sensor on SPI, flash on quad SPI, nRF52840 module, USB-C socket, charger and 3.0 V regulator](diagrams/11_custom_board.svg)
 
-This puts everything on one 20 × 33 mm board. The sensor moves from I²C to SPI, and memory grows from 2 to 16 MB. It is a draft with nine connections still unrouted. The reversed-cell protection is in the power diagram below. Order the board only after the first pod gives good readings on a bar.
+This puts everything on one 20 × 33 mm board. The sensor moves from I²C to SPI, and memory grows from 2 to 16 MB. Rev D is laid out on two layers and passes KiCad's checks, but it has not been built. The files are in [hardware/strap-board](../hardware/strap-board/README.md). The reversed-cell protection is in the power diagram below. Order the board only after the first pod gives good readings on a bar.
 
 ## Power on the custom board
 

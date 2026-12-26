@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "knurlink")(type "KiCad")(uri "${KIPRJMOD}/knurlink.pretty")(options "")(descr "Knurlink adjusted footprints"))
+)
